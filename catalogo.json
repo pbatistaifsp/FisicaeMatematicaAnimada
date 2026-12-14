@@ -1,0 +1,1443 @@
+[
+  {
+    "titulo": "Anti-floco Ortogonal com Simetria Quádrupla",
+    "area": "Matemática",
+    "tema": "Geometria Iterativa em Domínios Poligonais",
+    "palavrasChave": [
+      "anti-floco",
+      "retângulos semitransparentes",
+      "recursão",
+      "simetria",
+      "sobreposição"
+    ],
+    "url": "https://anti-floco-ortogonal-simetria-quadrupla.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-13"
+  },
+  {
+    "titulo": "Bulbos Fractais com Simetria Quíntupla",
+    "area": "Matemática",
+    "tema": "Geometria Iterativa em Domínios Poligonais",
+    "palavrasChave": [
+      "bulbos fractais",
+      "simetria quíntupla",
+      "círculos concêntricos",
+      "pentágono regular",
+      "recursão"
+    ],
+    "url": "https://bulbos-fractais-simetria-quintupla.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-13"
+  },
+  {
+    "titulo": "Fractal Heptagonal com Fronteira Dentada",
+    "area": "Matemática",
+    "tema": "Geometria Iterativa em Domínios Poligonais",
+    "palavrasChave": [
+      "heptágono regular",
+      "fronteira dentada",
+      "curva de Koch",
+      "perímetro",
+      "recursão"
+    ],
+    "url": "https://fractal-heptagonal-fronteira-dentada.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-13"
+  },
+  {
+    "titulo": "Fronteira de Koch em Domínio Hexagonal",
+    "area": "Matemática",
+    "tema": "Geometria Iterativa em Domínios Poligonais",
+    "palavrasChave": [
+      "curva de Koch",
+      "hexágono regular",
+      "perímetro",
+      "fronteira fractal",
+      "recursão"
+    ],
+    "url": "https://fronteira-koch-dominio-hexagonal.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-13"
+  },
+  {
+    "titulo": "Ilha de Koch Invertida",
+    "area": "Matemática",
+    "tema": "Geometria Iterativa em Domínios Poligonais",
+    "palavrasChave": [
+      "curva de Koch",
+      "octógono regular",
+      "recortes triangulares",
+      "perímetro",
+      "fronteira fractal",
+      "recursão"
+    ],
+    "url": "https://ilha-de-koch-invertida.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-14"
+  },
+  {
+    "titulo": "Ilha de Minkowski Invertida",
+    "area": "Matemática",
+    "tema": "Geometria Iterativa em Domínios Poligonais",
+    "palavrasChave": [
+      "curva de Minkowski",
+      "octógono regular",
+      "degraus ortogonais",
+      "perímetro",
+      "fronteira fractal",
+      "recursão"
+    ],
+    "url": "https://ilha-de-minkowski-invertida.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-14"
+  },
+  {
+    "titulo": "Subdivisão Heptagonal Recursiva",
+    "area": "Matemática",
+    "tema": "Geometria Iterativa em Domínios Poligonais",
+    "palavrasChave": [
+      "simetria heptagonal",
+      "sete ramos",
+      "heptágono regular",
+      "ramificação",
+      "recursão"
+    ],
+    "url": "https://subdivisao-hexagonal-heptagonal-recursiva.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-13"
+  },
+  {
+    "titulo": "Subdivisão Hexagonal Recursiva",
+    "area": "Matemática",
+    "tema": "Geometria Iterativa em Domínios Poligonais",
+    "palavrasChave": [
+      "simetria hexagonal",
+      "círculos",
+      "hexágono regular",
+      "ramificação",
+      "recursão"
+    ],
+    "url": "https://subdivisao-hexagonal-recursiva.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-13"
+  },
+  {
+    "titulo": "Subdivisão Pentagonal Recursiva",
+    "area": "Matemática",
+    "tema": "Geometria Iterativa em Domínios Poligonais",
+    "palavrasChave": [
+      "fractal pentagonal",
+      "pentágono regular",
+      "simetria quíntupla",
+      "círculos",
+      "recursão"
+    ],
+    "url": "https://subdivisao-pentagonal-recursiva.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-13"
+  },
+  {
+    "titulo": "Subdivisão Retangular Recursiva",
+    "area": "Matemática",
+    "tema": "Geometria Iterativa em Domínios Poligonais",
+    "palavrasChave": [
+      "fractal retangular",
+      "retângulos",
+      "recursão",
+      "ramificações diagonais",
+      "redução"
+    ],
+    "url": "https://subdivisao-retangular-recursiva.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-13"
+  },
+  {
+    "titulo": "Subdivisão Triangular Recursiva",
+    "area": "Matemática",
+    "tema": "Geometria Iterativa em Domínios Poligonais",
+    "palavrasChave": [
+      "triângulos equiláteros",
+      "recursão",
+      "redução",
+      "afastamento",
+      "sobreposição"
+    ],
+    "url": "https://subdivisao-triangular-recursiva.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-13"
+  },
+  {
+    "titulo": "Triângulo de Sierpiński por Espaço Negativo",
+    "area": "Matemática",
+    "tema": "Geometria Iterativa em Domínios Poligonais",
+    "palavrasChave": [
+      "fractal",
+      "triângulo de Sierpiński",
+      "recorte central",
+      "pontos médios",
+      "recursão"
+    ],
+    "url": "https://triangulo-sierpinski-espaco-negativo.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-13"
+  },
+  {
+    "titulo": "Self Affine Set Fractal",
+    "area": "Matemática",
+    "tema": "Box Fractal",
+    "palavrasChave": ["tapete autoafim", "autoafinidade", "recursão", "malha 3 × 2"],
+    "url": "https://self-affine-set-fractal.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-13"
+  },
+  {
+    "titulo": "Four-Hole Cross Carpet Fractal",
+    "area": "Matemática",
+    "tema": "Box Fractal",
+    "palavrasChave": ["tapete fractal", "cruz", "recursão", "máscaras de remoção", "malha 5 × 5"],
+    "url": "https://four-hole-cross-carpet-fractal.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-13"
+  },
+  {
+    "titulo": "Jerusalem Cross Fractal",
+    "area": "Matemática",
+    "tema": "Box Fractal",
+    "palavrasChave": ["cruz de Jerusalém", "recursão", "autossimilaridade", "malha 5 × 5"],
+    "url": "https://jerusalem-cross-fractal.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-13"
+  },
+  {
+    "titulo": "H-I Rivera Fractal",
+    "area": "Matemática",
+    "tema": "Box Fractal",
+    "palavrasChave": [
+      "fractal de Rivera",
+      "recursão",
+      "autossimilaridade",
+      "malha 3 × 3",
+      "sete células"
+    ],
+    "url": "https://h-i-rivera-fractal.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-12"
+  },
+  {
+    "titulo": "Vicsek Fractal",
+    "area": "Matemática",
+    "tema": "Box Fractal",
+    "palavrasChave": [
+      "fractal de Vicsek",
+      "recursão",
+      "autossimilaridade",
+      "malha 3 × 3",
+      "cruz",
+      "diagonais"
+    ],
+    "url": "https://vicsek-fractal.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-12"
+  },
+  {
+    "titulo": "Construção Recursiva a partir de Polígonos",
+    "area": "Matemática",
+    "tema": "Arte Generativa",
+    "palavrasChave": [
+      "polígonos concêntricos",
+      "recursão",
+      "paleta Bauhaus",
+      "triângulos",
+      "quadrados",
+      "hexágonos"
+    ],
+    "url": "https://construcao-recursiva-poligonos.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-12"
+  },
+  {
+    "titulo": "Construção Recursiva a partir de Triângulos",
+    "area": "Matemática",
+    "tema": "Arte Generativa",
+    "palavrasChave": [
+      "triângulos sobrepostos",
+      "recursão",
+      "interpolação",
+      "fractal",
+      "arte generativa"
+    ],
+    "url": "https://construcao-recursiva-triangulos.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-12"
+  },
+  {
+    "titulo": "Sierpinski Triangle Fractal",
+    "area": "Matemática",
+    "tema": "Box Fractal",
+    "palavrasChave": [
+      "triângulo de Sierpiński",
+      "fractal",
+      "recursão",
+      "autossimilaridade",
+      "pontos médios",
+      "baricentro"
+    ],
+    "url": "https://sierpinski-triangle-fractal.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-12"
+  },
+  {
+    "titulo": "Sierpinski Carpet Fractal",
+    "area": "Matemática",
+    "tema": "Box Fractal",
+    "palavrasChave": [
+      "tapete de Sierpiński",
+      "fractal",
+      "recursão",
+      "autossimilaridade",
+      "malha 3 × 3",
+      "malha 4 × 4"
+    ],
+    "url": "https://sierpinski-carpet-fractal.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-12"
+  },
+  {
+    "titulo": "H-Tree Fractal",
+    "area": "Matemática",
+    "tema": "Box Fractal",
+    "palavrasChave": [
+      "fractal",
+      "árvore em H",
+      "recursão",
+      "segmentos",
+      "gerações",
+      "fator de escala"
+    ],
+    "url": "https://h-tree-fractal.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-12"
+  },
+  {
+    "titulo": "T-Square Fractal",
+    "area": "Matemática",
+    "tema": "Box Fractal",
+    "palavrasChave": [
+      "fractal",
+      "T-Square",
+      "recursão",
+      "retângulos",
+      "gerações",
+      "fator de escala"
+    ],
+    "url": "https://t-square-fractal.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-11"
+  },
+  {
+    "titulo": "Epiciclo e Reta",
+    "area": "Matemática",
+    "tema": "Ciclóides, Epiciclóides e Hipociclóides",
+    "palavrasChave": [
+      "epiciclo",
+      "reta",
+      "trajetória retilínea",
+      "movimentos circulares",
+      "composição vetorial",
+      "segmento"
+    ],
+    "url": "https://epiciclo-reta.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-11"
+  },
+  {
+    "titulo": "Epiciclo e Deltoide",
+    "area": "Matemática",
+    "tema": "Ciclóides, Epiciclóides e Hipociclóides",
+    "palavrasChave": [
+      "epiciclo",
+      "deltoide",
+      "hipocicloide",
+      "três cúspides",
+      "rolamento interno",
+      "circunferências"
+    ],
+    "url": "https://epiciclo-deltoide.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-11"
+  },
+  {
+    "titulo": "Epiciclo e Astroide",
+    "area": "Matemática",
+    "tema": "Ciclóides, Epiciclóides e Hipociclóides",
+    "palavrasChave": [
+      "epiciclo",
+      "astroide",
+      "hipocicloide",
+      "quatro cúspides",
+      "rolamento interno",
+      "circunferências"
+    ],
+    "url": "https://epiciclo-astroide.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-11"
+  },
+  {
+    "titulo": "Epiciclo e Nefroide",
+    "area": "Matemática",
+    "tema": "Ciclóides, Epiciclóides e Hipociclóides",
+    "palavrasChave": [
+      "epiciclo",
+      "nefroide",
+      "epicicloide",
+      "cúspides",
+      "rolamento externo",
+      "circunferências"
+    ],
+    "url": "https://epiciclo-nefroide.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-11"
+  },
+  {
+    "titulo": "Epiciclo e Rosáceas",
+    "area": "Matemática",
+    "tema": "Ciclóides, Epiciclóides e Hipociclóides",
+    "palavrasChave": [
+      "epiciclo",
+      "rosáceas",
+      "pétalas",
+      "movimentos circulares",
+      "velocidades angulares",
+      "passagem pela origem"
+    ],
+    "url": "https://epiciclo-rosaceas.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-11"
+  },
+  {
+    "titulo": "Hipocicloide de N cúspides",
+    "area": "Matemática",
+    "tema": "Ciclóides, Epiciclóides e Hipociclóides",
+    "palavrasChave": [
+      "hipocicloide",
+      "cúspides",
+      "rolamento interno",
+      "deltoide",
+      "astroide",
+      "circunferências",
+      "razão entre raios"
+    ],
+    "url": "https://hipocicloide-n-cuspides.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-11"
+  },
+  {
+    "titulo": "Epicicloide de N cúspides",
+    "area": "Matemática",
+    "tema": "Ciclóides, Epiciclóides e Hipociclóides",
+    "palavrasChave": [
+      "epicicloide",
+      "cúspides",
+      "rolamento",
+      "cardioide",
+      "nefroide",
+      "circunferências",
+      "razão entre raios"
+    ],
+    "url": "https://epicicloide-n-cuspides.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-11"
+  },
+  {
+    "titulo": "Cônicas - Interseção de um plano com um cone circular reto duplo",
+    "area": "Matemática",
+    "tema": "Cônicas",
+    "palavrasChave": [
+      "seções cônicas",
+      "cone circular reto duplo",
+      "plano inclinado",
+      "parábola",
+      "elipse",
+      "hipérbole",
+      "círculo",
+      "geratriz",
+      "3D"
+    ],
+    "url": "https://conicas-parabola-3d.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-11"
+  },
+  {
+    "titulo": "Hipérbole — diferença das distâncias aos focos",
+    "area": "Matemática",
+    "tema": "Cônicas",
+    "palavrasChave": [
+      "hipérbole",
+      "focos",
+      "distâncias focais",
+      "diferença",
+      "valor absoluto",
+      "assíntotas",
+      "parametrização"
+    ],
+    "url": "https://hiperbole-diferenca-distancias-focos.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-11"
+  },
+  {
+    "titulo": "Elipse — A lição esquecida de Feynman",
+    "area": "Matemática",
+    "tema": "Cônicas",
+    "palavrasChave": [
+      "elipse",
+      "Feynman",
+      "focos",
+      "mediatriz",
+      "envoltória",
+      "lugar geométrico",
+      "círculo auxiliar"
+    ],
+    "url": "https://elipse-licao-esquecida-feynman.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-11"
+  },
+  {
+    "titulo": "Órbita de Marte por triangulação",
+    "area": "Física",
+    "tema": "As leis de Kepler",
+    "palavrasChave": [
+      "órbita de Marte",
+      "órbita da Terra",
+      "triangulação",
+      "linhas de visada",
+      "coordenadas polares",
+      "interseção de semirretas"
+    ],
+    "url": "https://orbita-marte-triangulacao-terra.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-10"
+  },
+  {
+    "titulo": "Órbita da Terra por triangulação",
+    "area": "Física",
+    "tema": "As leis de Kepler",
+    "palavrasChave": [
+      "elipse",
+      "triangulação",
+      "órbita da Terra",
+      "Marte fixo",
+      "coordenadas polares",
+      "interseção de semirretas"
+    ],
+    "url": "https://orbita-terra-triangulacao-marte.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-10"
+  },
+  {
+    "titulo": "Elipse — Excentricidade",
+    "area": "Matemática",
+    "tema": "Cônicas",
+    "palavrasChave": [
+      "elipse",
+      "excentricidade",
+      "coordenadas polares",
+      "focos",
+      "semieixos"
+    ],
+    "url": "https://elipse-excentricidade.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-10"
+  },
+  {
+    "titulo": "A segunda lei de Kepler",
+    "area": "Física",
+    "tema": "As leis de Kepler",
+    "palavrasChave": [
+      "lei das áreas",
+      "áreas varridas",
+      "órbitas elípticas",
+      "periélio",
+      "afélio",
+      "equação de Kepler"
+    ],
+    "url": "https://segunda-lei-kepler.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-10"
+  },
+  {
+    "titulo": "A terceira lei de Kepler",
+    "area": "Física",
+    "tema": "As leis de Kepler",
+    "palavrasChave": [
+      "período orbital",
+      "semieixo maior",
+      "regressão de potência",
+      "escala logarítmica",
+      "órbitas planetárias"
+    ],
+    "url": "https://terceira-lei-kepler.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-10"
+  },
+  {
+    "titulo": "A primeira lei de Kepler",
+    "area": "Física",
+    "tema": "As leis de Kepler",
+    "palavrasChave": [
+      "órbitas elípticas",
+      "forma polar",
+      "modelo heliocêntrico",
+      "foco comum",
+      "excentricidade",
+      "periélio",
+      "afélio"
+    ],
+    "url": "https://primeira-lei-kepler.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-10"
+  },
+  {
+    "titulo": "Órbitas da Terra, Marte e Júpiter",
+    "area": "Física",
+    "tema": "As leis de Kepler",
+    "palavrasChave": [
+      "órbitas elípticas",
+      "modelo heliocêntrico",
+      "lei das áreas",
+      "períodos orbitais",
+      "excentricidade",
+      "elongação"
+    ],
+    "url": "https://orbitas-terra-marte-jupiter.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-10"
+  },
+  {
+    "titulo": "Órbitas da Terra, Vênus e Mercúrio",
+    "area": "Física",
+    "tema": "As leis de Kepler",
+    "palavrasChave": [
+      "órbitas elípticas",
+      "modelo heliocêntrico",
+      "excentricidade",
+      "periélio",
+      "afélio",
+      "elongação"
+    ],
+    "url": "https://orbitas-terra-venus-mercurio.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-10"
+  },
+  {
+    "titulo": "Sistema Sol, Terra e Lua",
+    "area": "Física",
+    "tema": "Astronomia",
+    "palavrasChave": [
+      "Sol",
+      "Terra",
+      "Lua",
+      "órbita lunar",
+      "movimento orbital",
+      "referencial heliocêntrico",
+      "referencial geocêntrico"
+    ],
+    "url": "https://sistema-sol-terra-lua.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-10"
+  },
+  {
+    "titulo": "Hipocicloide",
+    "area": "Matemática",
+    "tema": "Ciclóides, Epiciclóides e Hipociclóides",
+    "palavrasChave": [
+      "hipocicloide",
+      "rolamento interno sem deslizamento",
+      "curvas paramétricas",
+      "cúspides",
+      "segmento de Tusi",
+      "deltoide",
+      "astroide"
+    ],
+    "url": "https://hipocicloide-rolamento.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-10"
+  },
+  {
+    "titulo": "Epicicloide",
+    "area": "Matemática",
+    "tema": "Ciclóides, Epiciclóides e Hipociclóides",
+    "palavrasChave": [
+      "epicicloide",
+      "rolamento sem deslizamento",
+      "curvas paramétricas",
+      "cúspides",
+      "cardioide",
+      "nefroide"
+    ],
+    "url": "https://epicicloide-rolamento.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-10"
+  },
+  {
+    "titulo": "Epiciclo e o Movimento Retrógrado dos Planetas",
+    "area": "Física",
+    "tema": "Astronomia",
+    "palavrasChave": [
+      "epiciclo",
+      "movimento retrógrado",
+      "planetas",
+      "modelo geocêntrico",
+      "deferente",
+      "esfera celeste"
+    ],
+    "url": "https://epiciclo-movimento-retrogrado.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-09"
+  },
+  {
+    "titulo": "Saturno — modelos geocêntrico e heliocêntrico",
+    "area": "Física",
+    "tema": "Astronomia",
+    "palavrasChave": [
+      "planetas",
+      "órbitas",
+      "geocentrismo",
+      "heliocentrismo"
+    ],
+    "url": "https://saturno-geocentrico-heliocentrico.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-09"
+  },
+  {
+    "titulo": "Marte e Júpiter — modelos geocêntrico e heliocêntrico",
+    "area": "Física",
+    "tema": "Astronomia",
+    "palavrasChave": [
+      "planetas",
+      "órbitas",
+      "geocentrismo",
+      "heliocentrismo"
+    ],
+    "url": "https://marte-jupiter-geocentrico-heliocentrico.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-09"
+  },
+  {
+    "titulo": "Mercúrio e Vênus - modelos geocêntrico e heliocêntrico",
+    "area": "Física",
+    "tema": "Astronomia",
+    "palavrasChave": [
+      "planetas",
+      "órbitas",
+      "geocentrismo",
+      "heliocentrismo"
+    ],
+    "url": "https://mercurio-venus-geocentrico-heliocentrico.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-08"
+  },
+  {
+    "titulo": "Marte, Júpiter e Saturno - modelo geocêntrico",
+    "area": "Física",
+    "tema": "Astronomia",
+    "palavrasChave": [
+      "planetas",
+      "órbitas",
+      "geocentrismo",
+      "epiciclos"
+    ],
+    "url": "https://marte-jupiter-saturno-modelo-geocentrico.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-08"
+  },
+  {
+    "titulo": "Mercúrio e Vênus — modelo geocêntrico",
+    "area": "Física",
+    "tema": "Astronomia",
+    "palavrasChave": [
+      "planetas",
+      "órbitas",
+      "geocentrismo",
+      "epiciclos"
+    ],
+    "url": "https://mercurio-venus-modelo-geocentrico.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-08"
+  },
+  {
+    "titulo": "A órbita de Saturno segundo o modelo geocêntrico",
+    "area": "Física",
+    "tema": "Astronomia",
+    "palavrasChave": [
+      "planetas",
+      "órbita",
+      "geocentrismo",
+      "epiciclo"
+    ],
+    "url": "https://saturno-modelo-geocentrico.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-08"
+  },
+  {
+    "titulo": "A órbita de Júpiter segundo o modelo geocêntrico",
+    "area": "Física",
+    "tema": "Astronomia",
+    "palavrasChave": [
+      "planetas",
+      "órbita",
+      "geocentrismo",
+      "epiciclo"
+    ],
+    "url": "https://jupiter-modelo-geocentrico.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-07"
+  },
+  {
+    "titulo": "A órbita de Marte segundo o modelo geocêntrico",
+    "area": "Física",
+    "tema": "Astronomia",
+    "palavrasChave": [
+      "planetas",
+      "órbita",
+      "geocentrismo",
+      "epiciclo"
+    ],
+    "url": "https://marte-modelo-geocentrico.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-06"
+  },
+  {
+    "titulo": "A órbita de Vênus segundo o modelo geocêntrico",
+    "area": "Física",
+    "tema": "Astronomia",
+    "palavrasChave": [
+      "planetas",
+      "órbita",
+      "geocentrismo",
+      "epiciclo"
+    ],
+    "url": "https://venus-modelo-geocentrico.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-05"
+  },
+  {
+    "titulo": "A órbita de Mercúrio segundo o modelo geocêntrico",
+    "area": "Física",
+    "tema": "Astronomia",
+    "palavrasChave": [
+      "planetas",
+      "órbita",
+      "geocentrismo",
+      "epiciclo"
+    ],
+    "url": "https://mercurio-modelo-geocentrico.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-05"
+  },
+  {
+    "titulo": "Queda Livre dos corpos — Galileu e Da Vinci",
+    "area": "Física",
+    "tema": "Cinemática",
+    "palavrasChave": [
+      "queda livre",
+      "Galileu",
+      "Da Vinci",
+      "movimento vertical",
+      "distâncias acumuladas"
+    ],
+    "url": "https://queda-livre-galileu-da-vinci.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-09"
+  },
+  {
+    "titulo": "Projéteis — lançamento oblíquo",
+    "area": "Física",
+    "tema": "Cinemática",
+    "palavrasChave": [
+      "trajetória",
+      "alcance",
+      "gravidade",
+      "lançamento"
+    ],
+    "url": "https://projeteis-lancamento-obliquo.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Oscilações perpendiculares — Elipse e Lissajous",
+    "area": "Física",
+    "tema": "Oscilações",
+    "palavrasChave": [
+      "composição de movimentos",
+      "figura de Lissajous",
+      "defasagem"
+    ],
+    "url": "https://oscilacoes-perpendiculares.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "MHS e MCU — Projeções e oscilações",
+    "area": "Física",
+    "tema": "Oscilações",
+    "palavrasChave": [
+      "movimento harmônico simples",
+      "movimento circular uniforme"
+    ],
+    "url": "https://mhs-mcu-projecoes.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Projéteis — MRU, Queda livre e Movimentos independentes",
+    "area": "Física",
+    "tema": "Cinemática",
+    "palavrasChave": [
+      "projétil",
+      "queda livre",
+      "composição de movimentos"
+    ],
+    "url": "https://projetil-mru-queda-livre.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Movimento em uma dimensão — MRU e MUA",
+    "area": "Física",
+    "tema": "Cinemática",
+    "palavrasChave": [
+      "velocidade",
+      "aceleração",
+      "movimento uniforme",
+      "movimento uniformemente acelerado"
+    ],
+    "url": "https://movimento-mru-mua.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Mandalas gerados por círculos",
+    "area": "Matemática",
+    "tema": "Mandala",
+    "palavrasChave": [
+      "mandalas",
+      "simetria radial",
+      "círculos",
+      "superposição"
+    ],
+    "url": "https://mandalas-circulos.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-07"
+  },
+  {
+    "titulo": "Mandalas gerados por octógonos",
+    "area": "Matemática",
+    "tema": "Mandala",
+    "palavrasChave": [
+      "mandalas",
+      "simetria radial",
+      "octógonos",
+      "polígonos"
+    ],
+    "url": "https://mandalas-octogonos.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-07"
+  },
+  {
+    "titulo": "Mandalas gerados por hexágonos",
+    "area": "Matemática",
+    "tema": "Mandala",
+    "palavrasChave": [
+      "mandalas",
+      "simetria radial",
+      "hexágonos",
+      "polígonos"
+    ],
+    "url": "https://mandalas-hexagonos.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-07"
+  },
+  {
+    "titulo": "Mandalas gerados por polígonos",
+    "area": "Matemática",
+    "tema": "Mandala",
+    "palavrasChave": [
+      "mandalas",
+      "polígonos",
+      "simetria radial",
+      "rotação",
+      "arte generativa"
+    ],
+    "url": "https://mandalas-poligonos.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-06"
+  },
+  {
+    "titulo": "Cicloide — rolamento sem deslizamento",
+    "area": "Matemática",
+    "tema": "Ciclóides, Epiciclóides e Hipociclóides",
+    "palavrasChave": [
+      "cicloide",
+      "rolamento",
+      "curvas paramétricas",
+      "movimento circular"
+    ],
+    "url": "https://cicloide.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-07"
+  },
+  {
+    "titulo": "Tautócrona — geometria e descida física",
+    "area": "Matemática",
+    "tema": "Ciclóides, Epiciclóides e Hipociclóides",
+    "palavrasChave": [
+      "tautócrona",
+      "cicloide",
+      "tempo de descida",
+      "curvas paramétricas"
+    ],
+    "url": "https://tautocrona.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-07"
+  },
+  {
+    "titulo": "Trocoide — translação e movimento circular",
+    "area": "Matemática",
+    "tema": "Ciclóides, Epiciclóides e Hipociclóides",
+    "palavrasChave": [
+      "trocoide",
+      "cicloide",
+      "curvas paramétricas",
+      "rolamento"
+    ],
+    "url": "https://trocoide.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-07"
+  },
+  {
+    "titulo": "Braquistócrona — geração geométrica da cicloide",
+    "area": "Matemática",
+    "tema": "Ciclóides, Epiciclóides e Hipociclóides",
+    "palavrasChave": [
+      "braquistócrona",
+      "cicloide",
+      "curvas paramétricas",
+      "rolamento"
+    ],
+    "url": "https://braquistocrona-cicloide.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-06"
+  },
+  {
+    "titulo": "Epiciclo e Cardióide",
+    "area": "Matemática",
+    "tema": "Ciclóides, Epiciclóides e Hipociclóides",
+    "palavrasChave": [
+      "epiciclo",
+      "cardióide",
+      "curvas paramétricas",
+      "rolamento"
+    ],
+    "url": "https://epiciclo-cardioide.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-06"
+  },
+  {
+    "titulo": "Epiciclo — Conceitos Fundamentais",
+    "area": "Matemática",
+    "tema": "Ciclóides, Epiciclóides e Hipociclóides",
+    "palavrasChave": [
+      "composição de movimentos",
+      "movimento circular",
+      "trajetória"
+    ],
+    "url": "https://epiciclo-conceitos-fundamentais.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Efeito Doppler, Ondas de Proa e Cone de Mach",
+    "area": "Física",
+    "tema": "Ondas",
+    "palavrasChave": [
+      "velocidade de propagação",
+      "frente de onda",
+      "frequência"
+    ],
+    "url": "https://efeito-doppler-ondas-proa-cone-mach.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Interferência entre ondas circulares",
+    "area": "Física",
+    "tema": "Ondas",
+    "palavrasChave": [
+      "superposição",
+      "fontes",
+      "diferença de fase"
+    ],
+    "url": "https://interferencia-ondas-circulares.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Ondas circulares progressivas",
+    "area": "Física",
+    "tema": "Ondas",
+    "palavrasChave": [
+      "propagação",
+      "frente de onda",
+      "comprimento de onda"
+    ],
+    "url": "https://ondas-circulares-progressivas.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Ondas estacionárias — extremidades fixa e livre",
+    "area": "Física",
+    "tema": "Ondas",
+    "palavrasChave": [
+      "condições de contorno",
+      "nós",
+      "ventres",
+      "modos normais"
+    ],
+    "url": "https://ondas-estacionarias-fixa-livre.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Ondas estacionárias — extremidades livres",
+    "area": "Física",
+    "tema": "Ondas",
+    "palavrasChave": [
+      "condições de contorno",
+      "nós",
+      "ventres",
+      "modos normais"
+    ],
+    "url": "https://ondas-estacionarias-extremidades-livres.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Ondas estacionárias — extremidades fixas",
+    "area": "Física",
+    "tema": "Ondas",
+    "palavrasChave": [
+      "condições de contorno",
+      "nós",
+      "ventres",
+      "modos normais"
+    ],
+    "url": "https://ondas-estacionarias-extremidades-fixas.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Batimentos entre Ondas Harmônicas Progressivas",
+    "area": "Física",
+    "tema": "Ondas",
+    "palavrasChave": [
+      "superposição",
+      "modulação",
+      "frequência"
+    ],
+    "url": "https://batimentos-ondas-progressivas.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Interferência entre Ondas Harmônicas Progressivas",
+    "area": "Física",
+    "tema": "Ondas",
+    "palavrasChave": [
+      "superposição",
+      "fase",
+      "amplitude"
+    ],
+    "url": "https://interferencia-ondas-progressivas.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Ondas Harmônicas Progressivas",
+    "area": "Física",
+    "tema": "Ondas",
+    "palavrasChave": [
+      "propagação",
+      "frequência",
+      "comprimento de onda"
+    ],
+    "url": "https://ondas-harmonicas-progressivas.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Batimentos",
+    "area": "Física",
+    "tema": "Oscilações",
+    "palavrasChave": [
+      "superposição",
+      "frequência",
+      "modulação"
+    ],
+    "url": "https://batimentos.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Interferência entre duas oscilações harmônicas",
+    "area": "Física",
+    "tema": "Oscilações",
+    "palavrasChave": [
+      "superposição",
+      "fase",
+      "amplitude"
+    ],
+    "url": "https://interferencia-oscilacoes-harmonicas.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Ressonância na ausência de amortecimento",
+    "area": "Física",
+    "tema": "Ressonância",
+    "palavrasChave": [
+      "oscilador forçado",
+      "frequência natural"
+    ],
+    "url": "https://ressonancia-sem-amortecimento.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Oscilações Harmônicas Forçadas e Amortecidas",
+    "area": "Física",
+    "tema": "Ressonância",
+    "palavrasChave": [
+      "oscilador forçado",
+      "dissipação",
+      "amortecimento"
+    ],
+    "url": "https://ressonancia-forcada-amortecida.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Oscilações Harmônicas Amortecidas",
+    "area": "Física",
+    "tema": "Oscilações",
+    "palavrasChave": [
+      "amortecimento",
+      "regime subcrítico",
+      "dissipação"
+    ],
+    "url": "https://oscilacoes-amortecidas-subcritico.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "MHS Energia",
+    "area": "Física",
+    "tema": "Oscilações",
+    "palavrasChave": [
+      "movimento harmônico simples",
+      "energia cinética",
+      "energia potencial"
+    ],
+    "url": "https://mhs-energia.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Movimento Harmônico Simples",
+    "area": "Física",
+    "tema": "Oscilações",
+    "palavrasChave": [
+      "MHS",
+      "amplitude",
+      "período",
+      "frequência"
+    ],
+    "url": "https://movimento-harmonico-simples.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Oscilações Harmônicas",
+    "area": "Física",
+    "tema": "Oscilações",
+    "palavrasChave": [
+      "amplitude",
+      "frequência",
+      "fase",
+      "período"
+    ],
+    "url": "https://oscilacoes-harmonicas.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Tesselação - Kirsrhombille",
+    "area": "Matemática",
+    "tema": "Tesselações",
+    "palavrasChave": [
+      "pavimentação do plano",
+      "geometria",
+      "simetria"
+    ],
+    "url": "https://tesselacao-kirsrhombille.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-04"
+  },
+  {
+    "titulo": "Tesselação - Trihexagonal",
+    "area": "Matemática",
+    "tema": "Tesselações",
+    "palavrasChave": [
+      "triângulos",
+      "hexágonos",
+      "pavimentação do plano",
+      "simetria"
+    ],
+    "url": "https://tesselacao-trihexagonal.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-04"
+  },
+  {
+    "titulo": "Tesselação - Rhombille",
+    "area": "Matemática",
+    "tema": "Tesselações",
+    "palavrasChave": [
+      "losangos",
+      "pavimentação do plano",
+      "geometria",
+      "simetria"
+    ],
+    "url": "https://tesselacao-rhombille.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-04"
+  },
+  {
+    "titulo": "Ladrilhos de Truchet - rede octagonal",
+    "area": "Matemática",
+    "tema": "Arte generativa",
+    "palavrasChave": [
+      "ladrilhos",
+      "rede octagonal",
+      "octógonos",
+      "quadrados",
+      "tesselação"
+    ],
+    "url": "https://truchet-rede-octagonal.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-03"
+  },
+  {
+    "titulo": "Ladrilhos de Truchet - rede hexagonal",
+    "area": "Matemática",
+    "tema": "Arte generativa",
+    "palavrasChave": [
+      "ladrilhos",
+      "rede hexagonal",
+      "tesselação",
+      "padrões geométricos"
+    ],
+    "url": "https://truchet-rede-hexagonal.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-03"
+  },
+  {
+    "titulo": "Ladrilhos de Truchet - rede quadrada",
+    "area": "Matemática",
+    "tema": "Arte generativa",
+    "palavrasChave": [
+      "ladrilhos",
+      "rede quadrada",
+      "tesselação",
+      "padrões geométricos"
+    ],
+    "url": "https://truchet-rede-quadrada.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-03"
+  },
+  {
+    "titulo": "Elipse — soma das distâncias aos focos",
+    "area": "Matemática",
+    "tema": "Cônicas",
+    "palavrasChave": [
+      "elipse",
+      "focos",
+      "distância focal"
+    ],
+    "url": "https://elipse-soma-focal.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Elipse - distância à reta diretriz",
+    "area": "Matemática",
+    "tema": "Cônicas",
+    "palavrasChave": [
+      "elipse",
+      "foco",
+      "diretriz",
+      "excentricidade"
+    ],
+    "url": "https://elipse-diretriz-lateral.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Parábola - distância à reta diretriz",
+    "area": "Matemática",
+    "tema": "Cônicas",
+    "palavrasChave": [
+      "parábola",
+      "parametrização",
+      "coordenadas cartesianas"
+    ],
+    "url": "https://parabola-cartesiana-parametrica.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Tesselação envolvendo Octógonos e Quadrados no Disco de Poincaré",
+    "area": "Matemática",
+    "tema": "Disco de Poincaré",
+    "palavrasChave": [
+      "projeção radial",
+      "geometria",
+      "paleta Bauhaus"
+    ],
+    "url": "https://poincare-bauhaus.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Ladrilhos de Truchet no disco de Poincaré",
+    "area": "Matemática",
+    "tema": "Disco de Poincaré",
+    "palavrasChave": [
+      "projeção radial",
+      "tesselação",
+      "arte generativa"
+    ],
+    "url": "https://truchet-disco-poincare.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Quadrados no disco de Poincaré",
+    "area": "Matemática",
+    "tema": "Disco de Poincaré",
+    "palavrasChave": [
+      "projeção radial",
+      "polígonos",
+      "tesselação"
+    ],
+    "url": "https://quadrados-disco-poincare.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Triângulos no disco de Poincaré",
+    "area": "Matemática",
+    "tema": "Disco de Poincaré",
+    "palavrasChave": [
+      "projeção radial",
+      "polígonos",
+      "tesselação"
+    ],
+    "url": "https://triangulos-disco-poincare.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Hexágonos no disco de Poincaré",
+    "area": "Matemática",
+    "tema": "Disco de Poincaré",
+    "palavrasChave": [
+      "projeção radial",
+      "polígonos",
+      "tesselação"
+    ],
+    "url": "https://hexagonos-disco-poincare.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Retângulos no disco de Poincaré",
+    "area": "Matemática",
+    "tema": "Disco de Poincaré",
+    "palavrasChave": [
+      "projeção radial",
+      "polígonos",
+      "tesselação"
+    ],
+    "url": "https://retangulos-disco-poincare.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Hipérbole - distância à reta diretriz",
+    "area": "Matemática",
+    "tema": "Cônicas",
+    "palavrasChave": [
+      "hipérbole",
+      "focos",
+      "assíntotas",
+      "excentricidade"
+    ],
+    "url": "https://conica-hiperbole.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Tesselação - Girih",
+    "area": "Matemática",
+    "tema": "Tesselações",
+    "palavrasChave": [
+      "motivos geométricos",
+      "polígonos",
+      "encaixe"
+    ],
+    "url": "https://girih-editor-manual.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Tesselação - Snub Square",
+    "area": "Matemática",
+    "tema": "Tesselações",
+    "palavrasChave": [
+      "polígonos",
+      "triângulos",
+      "quadrados"
+    ],
+    "url": "https://snub-square-explorador.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Tesselação - Cairo",
+    "area": "Matemática",
+    "tema": "Tesselações",
+    "palavrasChave": [
+      "pentágonos",
+      "pavimentação"
+    ],
+    "url": "https://cairo-pentagonal-explorer.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  },
+  {
+    "titulo": "Tesselação Penrose P3",
+    "area": "Matemática",
+    "tema": "Tesselações",
+    "palavrasChave": [
+      "Penrose",
+      "Robinson",
+      "aperiodicidade",
+      "geometria"
+    ],
+    "url": "https://penrose-p3-robinson-explorador.pbatistaramos.chatgpt.site/",
+    "dataInclusao": null
+  }
+]

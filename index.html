@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Física e Matemática Animada — Exploradores Didáticos</title>
+  <meta name="description" content="Catálogo de exploradores didáticos de Física e Matemática.">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#catalogo">Ir para o catálogo</a>
+  <header class="hero">
+    <div class="container hero-inner">
+      <div>
+        <h1>Física e Matemática Animada</h1>
+        <p>Exploradores Didáticos sobre conteúdos de Física e Matemática baseados em animações construídas nas calculadoras gráficas Desmos e GeoGebra e na biblioteca P5.js.</p>
+      </div>
+      <img class="hero-image" src="fema.webp" width="2048" height="1152" alt="Três composições geométricas com padrões de linhas, círculos e triângulos sobre fundo preto">
+    </div>
+  </header>
+  <main class="container" id="catalogo" tabindex="-1">
+    <div id="resultados"></div>
+    <section class="toolbar" aria-label="Pesquisar e filtrar">
+      <div class="search">
+        <label for="busca">Buscar exploradores</label>
+        <input type="search" id="busca" placeholder="Ex.: ressonância, elipse ou fractal" autocomplete="off" disabled>
+      </div>
+      <div class="filters" aria-label="Filtrar por área" role="group">
+        <button type="button" data-area="Todos" aria-pressed="true" disabled>Todos <span></span></button>
+        <button type="button" data-area="Física" aria-pressed="false" disabled>Física <span></span></button>
+        <button type="button" data-area="Matemática" aria-pressed="false" disabled>Matemática <span></span></button>
+      </div>
+    </section>
+    <p id="status" role="status">Carregando catálogo…</p>
+    <noscript>Ative o JavaScript para carregar o catálogo e usar a busca.</noscript>
+  </main>
+  <footer class="container">Os exploradores abrem em nova aba e seguem as permissões de acesso de cada site.</footer>
+</body>
+</html>
