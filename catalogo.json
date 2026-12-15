@@ -1,5 +1,55 @@
 [
   {
+    "titulo": "Pêndulo Simples — Amplitudes Arbitrárias",
+    "area": "Física",
+    "tema": "Cinemática",
+    "palavrasChave": [
+      "pêndulo simples",
+      "oscilações",
+      "movimento pendular",
+      "amplitude angular",
+      "grandes amplitudes",
+      "período",
+      "gravidade"
+    ],
+    "url": "https://pendulo-simples-amplitudes-arbitrarias.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-15"
+  },
+  {
+    "titulo": "Queda dos corpos sob a influência da resistência do ar - dependência quadrática com a velocidade",
+    "area": "Física",
+    "tema": "Cinemática",
+    "palavrasChave": [
+      "queda livre",
+      "movimento vertical",
+      "arrasto quadrático",
+      "resistência quadrática do ar",
+      "velocidade terminal",
+      "velocidade limite",
+      "Galileu",
+      "altas velocidades"
+    ],
+    "url": "https://queda-resistencia-quadratica.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-15"
+  },
+  {
+    "titulo": "Queda dos corpos sob a influência da resistência do ar - dependência linear com a velocidade",
+    "area": "Física",
+    "tema": "Cinemática",
+    "palavrasChave": [
+      "queda livre",
+      "arrasto linear",
+      "resistência linear do ar",
+      "velocidade limite",
+      "velocidade terminal",
+      "Galileu",
+      "movimento vertical",
+      "lei dos números ímpares"
+    ],
+    "url": "https://queda-resistencia-linear.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-14"
+  },
+  {
     "titulo": "Anti-floco Ortogonal com Simetria Quádrupla",
     "area": "Matemática",
     "tema": "Geometria Iterativa em Domínios Poligonais",
@@ -794,7 +844,7 @@
     "dataInclusao": "2026-12-09"
   },
   {
-    "titulo": "Projéteis — lançamento oblíquo",
+    "titulo": "Projéteis — Independência dos movimentos horizontal e vertical e o problema do caçador e do macaco",
     "area": "Física",
     "tema": "Cinemática",
     "palavrasChave": [
