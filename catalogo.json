@@ -32,23 +32,23 @@
     "url": "https://queda-resistencia-quadratica.pbatistaramos.chatgpt.site/",
     "dataInclusao": "2026-12-15"
   },
-  {
-    "titulo": "Queda dos corpos sob a influência da resistência do ar - dependência linear com a velocidade",
-    "area": "Física",
-    "tema": "Cinemática",
-    "palavrasChave": [
-      "queda livre",
-      "arrasto linear",
-      "resistência linear do ar",
-      "velocidade limite",
-      "velocidade terminal",
-      "Galileu",
-      "movimento vertical",
-      "lei dos números ímpares"
-    ],
-    "url": "https://queda-resistencia-linear.pbatistaramos.chatgpt.site/",
-    "dataInclusao": "2026-12-14"
-  },
+ {
+  "titulo": "Queda dos corpos sob a influência da resistência do ar - dependência linear com a velocidade",
+  "area": "Física",
+  "tema": "Cinemática",
+  "palavrasChave": [
+    "queda livre",
+    "arrasto linear",
+    "resistência linear do ar",
+    "velocidade limite",
+    "velocidade terminal",
+    "Galileu",
+    "movimento vertical",
+    "lei dos números ímpares"
+  ],
+  "url": "./queda_resistencia_linear/",
+  "dataInclusao": "2026-12-14"
+},
   {
     "titulo": "Anti-floco Ortogonal com Simetria Quádrupla",
     "area": "Matemática",
