@@ -1,5 +1,21 @@
 [
   {
+    "titulo": "Pêndulo amortecido — amplitudes arbitrárias",
+    "area": "Física",
+    "tema": "Cinemática",
+    "palavrasChave": [
+      "pêndulo amortecido",
+      "oscilações amortecidas",
+      "regime subcrítico",
+      "amortecimento",
+      "movimento pendular",
+      "amplitude angular",
+      "grandes amplitudes"
+    ],
+    "url": "./Pendulo_Amortecido_Subcritico_Amplitudes_Arbitrarias/",
+    "dataInclusao": "2026-12-15"
+  },
+  {
     "titulo": "Pêndulo Simples — Amplitudes Arbitrárias",
     "area": "Física",
     "tema": "Cinemática",
