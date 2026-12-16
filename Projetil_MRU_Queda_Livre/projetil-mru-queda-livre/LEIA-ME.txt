@@ -1,0 +1,10 @@
+Projétil — MRU, queda livre e movimentos independentes
+Versão de 16/12/2026
+
+Extraia a pasta inteira e abra dist/index.html no navegador. Os três modos funcionam offline. Apenas os links para as construções originais do Desmos exigem internet.
+
+O arquivo dist/sketch.js contém o modelo físico, a animação, os controles e os estilos. Mantenha a biblioteca p5.js em dist/vendor/p5.min.js.
+
+Para publicar no GitHub Pages, copie o conteúdo de dist para a pasta projetil-mru-queda-livre na raiz publicada do portal. Preserve a subpasta vendor. Na página inicial, use o endereço relativo ./projetil-mru-queda-livre/ para abrir o explorador.
+
+A configuração .openai/hosting.json pertence ao projeto original no ChatGPT Sites. Ela é dispensável para execução local e para o GitHub Pages.
