@@ -27,15 +27,11 @@ const tituloQueda = 'Queda Livre dos corpos — Galileu e Da Vinci';
 const enderecoSketch = document.currentScript?.src;
 const estadoQueda = {
   altura: QL.altura, tempo: 0, velocidade: QL.velocidadeInicial, tocando: false,
-  tema: 'geogebra', marcas: true, segmentos: true, grade: false, zoom: 1, dx: 0, dy: 0,
+  marcas: true, segmentos: true, grade: false, zoom: 1, dx: 0, dy: 0,
 };
-const coresMarcas = ['#6557d2', '#b91c33', '#a33e00', '#26713d', '#165aab', '#6341ac', '#525a67', '#323942'];
 const coresMarcasEscuras = ['#c9baff', '#ff899a', '#ffae73', '#8bd6a4', '#8cc8ff', '#c4a8ff', '#c6cedb', '#edf2fa'];
 const vistaQueda = { minY: -49, maxY: QL.altura + 14 };
-const temasQueda = {
-  geogebra: { fundo: '#fcfdff', texto: '#182941', grade: '#cdd7e3', segmento: '#576577', ponto: '#078858', borda: '#004e35', marcas: coresMarcas },
-  escuro: { fundo: '#000000', texto: '#ebf0fa', grade: '#303c4b', segmento: '#98a6ba', ponto: '#57eba6', borda: '#146644', marcas: coresMarcasEscuras },
-};
+const temaQueda = { fundo: '#000000', texto: '#ebf0fa', grade: '#303c4b', segmento: '#98a6ba', ponto: '#57eba6', borda: '#146644', marcas: coresMarcasEscuras };
 const numeroQueda = new Intl.NumberFormat('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 let qlUI, qlCanvas, qlArraste, qlUltimoInstante;
 
@@ -81,7 +77,7 @@ function draw() {
     }
     sincronizarQueda();
   }
-  const tema = temasQueda[estadoQueda.tema];
+  const tema = temaQueda;
   background(tema.fundo);
   if (estadoQueda.grade) desenharGradeQueda(tema);
   for (const modelo of modelosQueda) desenharModeloQueda(modelo, tema);
@@ -241,8 +237,6 @@ function construirInterfaceQueda() {
         </fieldset>
         <fieldset class="ql-panel">
           <legend>Visualização</legend>
-          <label for="ql-theme">Fundo</label>
-          <select id="ql-theme"><option value="geogebra">Janela do GeoGebra</option><option value="escuro">Fundo Preto</option></select>
           <div class="ql-layers">
             <label><input id="ql-marks" type="checkbox" checked> Marcas de distância</label>
             <label><input id="ql-segments" type="checkbox" checked> Segmentos de queda</label>
@@ -311,10 +305,6 @@ function construirInterfaceQueda() {
     estadoQueda.tempo = 0;
     atualizarQueda();
   });
-  el('theme').addEventListener('change', event => {
-    estadoQueda.tema = event.target.value;
-    atualizarQueda();
-  });
   for (const [id,campo] of [['marks','marcas'], ['segments','segmentos'], ['grid','grade']]) {
     el(id).addEventListener('change', event => {
       estadoQueda[campo] = event.target.checked;
@@ -334,8 +324,7 @@ function construirInterfaceQueda() {
   el('reset').addEventListener('click', () => {
     pausarQueda();
     Object.assign(estadoQueda, { altura: QL.altura, tempo: 0, velocidade: QL.velocidadeInicial,
-      tema: 'geogebra', marcas: true, segmentos: true, grade: false, zoom: 1, dx: 0, dy: 0 });
-    el('theme').value = estadoQueda.tema;
+      marcas: true, segmentos: true, grade: false, zoom: 1, dx: 0, dy: 0 });
     el('marks').checked = estadoQueda.marcas;
     el('segments').checked = estadoQueda.segmentos;
     el('grid').checked = estadoQueda.grade;
@@ -361,7 +350,7 @@ const estiloQueda = `
   .ql-panel-head { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; padding: 0 0 12px; }
   .ql-panel h2 { margin: 0; font-size: 1.2rem; }
   .ql-panel-head span, .ql-hint { font-size: .875rem; }
-  #ql-vis { width: 100%; overflow: hidden; border-radius: 8px; }
+  #ql-vis { background: #000; width: 100%; overflow: hidden; border-radius: 8px; }
   #ql-vis canvas { display: block; cursor: grab; touch-action: none; }
   #ql-vis canvas:active { cursor: grabbing; }
   .ql-controls { display: grid; gap: 12px; }
@@ -370,12 +359,11 @@ const estiloQueda = `
   .ql-controls label { display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; gap: 4px; font-size: .94rem; }
   .ql-controls input[type=range] { width: 100%; display: block; margin: 5px 0 14px; }
   .ql-controls input { accent-color: #a4dfc3; }
-  .ql-controls select { width: 100%; margin-top: 6px; }
   .ql-layers { display: grid; margin: 12px 0; gap: 5px; }
   .ql-layers label { justify-content: flex-start; gap: 7px; }
   output { color: #a4dfc3; font-variant-numeric: tabular-nums; }
   .ql-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
-  .ql-app button, .ql-app select, .ql-button { min-height: 40px; border-radius: 7px; border: 1px solid #51667c; background: #1e2b3b; color: #edf2f8; padding: 7px 12px; font: inherit; }
+  .ql-app button, .ql-button { min-height: 40px; border-radius: 7px; border: 1px solid #51667c; background: #1e2b3b; color: #edf2f8; padding: 7px 12px; font: inherit; }
   .ql-app button, .ql-button { cursor: pointer; font-weight: 600; }
   .ql-button { text-decoration: none; }
   .ql-app .ql-primary { background: #a4dfc3; border-color: #a4dfc3; color: #0e251e; }
