@@ -8,8 +8,10 @@ export function validarCatalogo(registros) {
   if (!Array.isArray(registros)) throw new Error('O catálogo deve conter uma lista de registros.');
   const porUrl = new Map();
   for (const item of registros) {
-    const url = new URL(item.url);
-    const valido = url.protocol === 'https:' && url.hostname.endsWith('.pbatistaramos.chatgpt.site')
+    const url = new URL(item.url, window.location.href);
+    const dominioPermitido = url.hostname === window.location.hostname
+      || url.hostname.endsWith('.pbatistaramos.chatgpt.site');
+    const valido = (url.protocol === 'https:' || url.protocol === 'http:') && dominioPermitido
       && !url.username && !url.password && areas.includes(item.area)
       && typeof item.titulo === 'string' && item.titulo.trim()
       && typeof item.tema === 'string' && item.tema.trim()
@@ -28,3 +30,4 @@ export function filtrar(catalogo, busca) {
     return termos.every(termo => texto.includes(termo));
   });
 }
+
