@@ -725,7 +725,7 @@
       "geocentrismo",
       "heliocentrismo"
     ],
-    "url": "https://saturno-geocentrico-heliocentrico.pbatistaramos.chatgpt.site/",
+    "url": "./Saturno_Geocentrico_Heliocentrico/",
     "dataInclusao": "2026-12-09"
   },
   {
@@ -777,7 +777,7 @@
       "geocentrismo",
       "epiciclos"
     ],
-    "url": "https://mercurio-venus-modelo-geocentrico.pbatistaramos.chatgpt.site/",
+    "url": "./Mercurio_Modelo_Geocentrico/",
     "dataInclusao": "2026-12-08"
   },
   {
@@ -816,7 +816,7 @@
       "geocentrismo",
       "epiciclo"
     ],
-    "url":  "./Marte_Modelo_Geocentrico/",
+    "url": "./Marte_Modelo_Geocentrico/",
     "dataInclusao": "2026-12-06"
   },
   {
