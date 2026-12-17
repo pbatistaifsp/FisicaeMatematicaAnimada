@@ -1,5 +1,50 @@
 [
   {
+    "titulo": "Osciladores Acoplados",
+    "area": "Física",
+    "tema": "Cinemática e Dinâmica",
+    "palavrasChave": [
+      "oscilações acopladas",
+      "duas massas",
+      "três molas",
+      "massa-mola",
+      "acoplamento",
+      "batimentos",
+      "espaço de fase"
+    ],
+    "url": "./Osciladores_Acoplados/",
+    "dataInclusao": "2026-12-17"
+  },
+  {
+    "titulo": "Oscilador Harmônico Forçado — Explorador Didático",
+    "area": "Física",
+    "tema": "Cinemática e Dinâmica",
+    "palavrasChave": [
+      "oscilações forçadas",
+      "massa-mola",
+      "resposta transitória",
+      "resposta permanente",
+      "força externa"
+    ],
+    "url": "./Oscilador_Harmonico_Forcado_Amortecido/",
+    "dataInclusao": "2026-12-16"
+  },
+  {
+    "titulo": "Oscilador Harmônico — Explorador Didático",
+    "area": "Física",
+    "tema": "Cinemática e Dinâmica",
+    "palavrasChave": [
+      "oscilador harmônico simples",
+      "oscilações",
+      "amortecimento",
+      "posição",
+      "velocidade",
+      "espaço de fase"
+    ],
+   "url": "./Oscilador_Harmonico/",
+    "dataInclusao": "2026-12-16"
+  },
+  {
     "titulo": "Pêndulo amortecido — amplitudes arbitrárias",
     "area": "Física",
     "tema": "Cinemática",
