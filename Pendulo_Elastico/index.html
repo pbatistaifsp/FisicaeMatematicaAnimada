@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070b10">
+  <title>Pêndulo Elástico — Explorador Didático</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.11/lib/p5.min.js"></script>
+  <script defer src="sketch.js"></script>
+</head>
+<body>
+  <main class="page">
+    <header class="page-header">
+      <div class="eyebrow">Física · Oscilações acopladas</div>
+      <h1>Pêndulo Elástico</h1>
+      <p>Explore como os movimentos angular e radial se relacionam. Compare a sintonia 2:1 ajustada no equilíbrio estático com uma condição fora da ressonância.</p>
+    </header>
+
+    <section class="workspace" aria-label="Animação e controles do explorador">
+      <div class="visual-card">
+        <div class="visual-heading">
+          <div><h2>Animação e gráficos sincronizados</h2><p id="time-readout" aria-live="polite">t = 0,00 s · θ = 3,0° · r = 0,910 m</p></div>
+          <span class="live-pill"><span></span> Estado da simulação</span>
+        </div>
+        <div id="canvas-host" aria-label="Animação física da massa e da mola com três gráficos relacionados"></div>
+        <p class="caption">O ponto destacado nos gráficos corresponde ao mesmo instante da animação. A escala visual é esquemática e não altera os cálculos.</p>
+      </div>
+
+      <aside class="control-card" aria-label="Controles">
+        <h2>Controles</h2>
+        <p class="control-intro">Escolha a sintonia e as condições iniciais. A velocidade afeta somente a reprodução.</p>
+
+        <label for="mode-select">Condição dinâmica</label>
+        <select id="mode-select">
+          <option value="resonance">Ressonância ajustada 2:1</option>
+          <option value="outside">Fora da ressonância — k = 40 N/m</option>
+        </select>
+        <p class="hint">A constante elástica decorre do modo selecionado.</p>
+
+        <div class="slider-block">
+          <div class="slider-label"><label for="theta-slider">Ângulo inicial θ₀</label><output id="theta-value">10°</output></div>
+          <input id="theta-slider" type="range" min="-60" max="60" step="1" value="10">
+          <div class="range-hint"><span>−60°</span><span>60° · passo 1°</span></div>
+        </div>
+
+        <div class="slider-block">
+          <div class="slider-label"><label for="radius-slider">Comprimento inicial r₀</label><output id="radius-value">0,91 m</output></div>
+          <input id="radius-slider" type="range" min="91" max="110" step="1" value="91">
+          <div class="range-hint"><span>0,91 m</span><span>1,10 m · passo 0,01 m</span></div>
+        </div>
+
+        <div class="slider-block">
+          <div class="slider-label"><label for="speed-slider">Velocidade da animação</label><output id="speed-value">0,6×</output></div>
+          <input id="speed-slider" type="range" min="0.2" max="1" step="0.2" value="0.6">
+          <div class="range-hint"><span>0,2×</span><span>1,0× · passo 0,2×</span></div>
+        </div>
+
+        <div class="slider-block timeline-block">
+          <div class="slider-label"><label for="time-slider">Instante da simulação</label><output id="time-value">0,00 s</output></div>
+          <input id="time-slider" type="range" min="0" max="24" step="0.004" value="0">
+          <div class="range-hint"><span>0 s</span><span id="time-end-hint">até 24 s ou evento de raio mínimo</span></div>
+        </div>
+
+        <div class="button-grid">
+          <button id="play-button" class="primary">Reproduzir</button>
+          <button id="pause-button">Pausar</button>
+          <button id="restart-button">Reiniciar</button>
+          <button id="restore-button" class="wide">Restaurar configuração inicial</button>
+          <button id="export-button" class="wide">Exportar visualização PNG</button>
+          <a id="download-button" class="button-link wide" href="sketch.js" download="pendulo-elastico-sketch.js">Baixar sketch.js completo</a>
+        </div>
+        <p id="status-message" class="status" aria-live="polite">Pronto para explorar.</p>
+      </aside>
+    </section>
+
+    <section class="info-grid" aria-label="Modelo e resultados">
+      <article class="info-card equations">
+        <h2>Modelo matemático</h2>
+        <div class="equation">θ̈ = −(g/r) sen θ − (2/r) ṙ θ̇</div>
+        <div class="equation">r̈ = −(k/m)(r − l) + g cos θ + r θ̇²</div>
+        <p>O estado é (θ, θ̇, r, ṙ). O ângulo é medido a partir da vertical inferior. Não há amortecimento nas equações do notebook.</p>
+        <p class="small-note">Integração numérica por Runge–Kutta de quarta ordem, com passo fixo de 0,004 s.</p>
+      </article>
+      <article class="info-card">
+        <h2>Parâmetros e frequências no equilíbrio</h2>
+        <dl class="results">
+          <div><dt>Massa m</dt><dd>10/9,8 kg</dd></div>
+          <div><dt>Constante elástica k</dt><dd id="k-result">30,00 N/m</dd></div>
+          <div><dt>Comprimento natural l</dt><dd>1,00 m</dd></div>
+          <div><dt>Comprimento de equilíbrio r<sub>eq</sub></dt><dd id="req-result">1,333 m</dd></div>
+          <div><dt>Razão ω radial / ω angular</dt><dd id="ratio-result">2,000 : 1</dd></div>
+          <div><dt>ω radial</dt><dd id="wr-result">5,422 rad/s</dd></div>
+          <div><dt>ω angular</dt><dd id="wt-result">2,711 rad/s</dd></div>
+        </dl>
+        <p id="resonance-note" class="small-note">A sintonia local 2:1 é calculada em torno do comprimento de equilíbrio estático.</p>
+      </article>
+      <article class="info-card activities">
+        <h2>Investigue</h2>
+        <ol>
+          <li>Compare a troca de energia entre os movimentos angular e radial nos dois modos.</li>
+          <li>Altere θ₀ mantendo r₀. A razão 2:1 continua descrevendo o movimento para amplitudes grandes?</li>
+          <li>Altere r₀ e observe como a extensão inicial da mola muda o movimento posterior.</li>
+          <li>Compare k = 40 N/m, valor final usado no notebook, com k = 30 N/m, que ajusta a razão local 2:1.</li>
+        </ol>
+      </article>
+    </section>
+    <footer>Explorador didático · As frequências são aproximações de pequenas oscilações em torno do equilíbrio estático.</footer>
+  </main>
+</body>
+</html>
