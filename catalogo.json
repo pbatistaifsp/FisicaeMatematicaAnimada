@@ -1,5 +1,21 @@
 [
   {
+    "titulo": "Projéteis — Arrasto Quadrático",
+    "area": "Física",
+    "tema": "Cinemática e Dinâmica",
+    "palavrasChave": [
+      "resistência do ar",
+      "arrasto quadrático",
+      "lançamento oblíquo",
+      "trajetória",
+      "alcance",
+      "velocidade inicial",
+      "ângulo de lançamento"
+    ],
+    "url": "./Projeteis_Arrasto_Quadratico/",
+    "dataInclusao": "2026-12-17"
+  },
+  {
     "titulo": "Osciladores Acoplados",
     "area": "Física",
     "tema": "Cinemática e Dinâmica",
