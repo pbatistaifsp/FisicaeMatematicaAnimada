@@ -69,7 +69,7 @@ function setup(){
 }
 function draw(){ghAdvance(performance.now());ghRender();ghPanel();}
 function ghRender(){
- const ink='#edf5fc',colors=gp[gv.palette],c=ghCamera(),p=ghPositions(gs.t);background('#000000');ghGrid(c,ink);
+ const bg='#000000',ink='#edf5fc',colors=gp[gv.palette],c=ghCamera(),p=ghPositions(gs.t);background(bg);ghGrid(c,ink);
  if(gv.paths){
   ghCurve('geo','sol',colors[1],.8,c,p);ghCurve('helio','terra',colors[0],1,c,p);
   for(const [k,col] of [['venus',colors[2]],['mercurio',colors[3]]])if(gv[k]){ghCurve('geo',k,col,1,c,p);ghCurve('helio',k,col,1,c,p);}
