@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070a0f">
+  <title>Projéteis — Arrasto Quadrático</title>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.3/p5.min.js" defer></script>
+  <script src="sketch.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="intro">
+      <p class="eyebrow">Explorador didático · Mecânica</p>
+      <h1>Projéteis — Arrasto Quadrático</h1>
+      <p class="lede">Compare o lançamento com resistência do ar quadrática ao caso ideal sem arrasto. Os gráficos de posição horizontal, posição vertical e trajetória acompanham o mesmo instante da animação.</p>
+    </header>
+
+    <section class="layout" aria-label="Simulação e controles">
+      <section class="visual card" aria-label="Três gráficos sincronizados">
+        <div class="visual-heading">
+          <div>
+            <h2>Gráficos sincronizados</h2>
+            <p id="instant-readout">t = 0,00 s</p>
+          </div>
+          <div class="legend" aria-label="Legenda">
+            <span><i class="swatch drag"></i>Com arrasto</span>
+            <span><i class="swatch vacuum"></i>Sem arrasto</span>
+          </div>
+        </div>
+        <div id="canvas-holder" aria-label="Visualização p5.js"></div>
+        <p class="caption">Os pontos coloridos representam o mesmo instante nos três gráficos. A reprodução termina quando o projétil com o valor de B selecionado toca o solo.</p>
+      </section>
+
+      <aside class="controls card" aria-labelledby="controls-title">
+        <h2 id="controls-title">Controles</h2>
+        <p class="subtle">Ajuste o lançamento e o coeficiente de arrasto. A velocidade de reprodução altera apenas o relógio da animação.</p>
+
+        <label class="control" for="v0">
+          <span>Velocidade inicial <b id="v0-value">20 m/s</b></span>
+          <input id="v0" type="range" min="10" max="30" step="5" value="20">
+          <small>10 a 30 m/s · passo 5 m/s</small>
+        </label>
+        <label class="control" for="angle">
+          <span>Ângulo inicial <b id="angle-value">45°</b></span>
+          <input id="angle" type="range" min="40" max="50" step="1" value="45">
+          <small>40° a 50° · passo 1°</small>
+        </label>
+        <label class="control" for="drag">
+          <span>Coeficiente B <b id="drag-value">0,10 kg/m</b></span>
+          <input id="drag" type="range" min="0" max="10" step="1" value="2">
+          <small>0 a 0,50 kg/m · passo 0,05 kg/m</small>
+        </label>
+        <label class="control" for="speed">
+          <span>Velocidade da reprodução <b id="speed-value">0,6×</b></span>
+          <input id="speed" type="range" min="1" max="5" step="1" value="3">
+          <small>0,2× a 1,0× · passo 0,2×</small>
+        </label>
+
+        <div class="control time-control">
+          <label for="time">Instante da animação <b id="time-value">0,00 s</b></label>
+          <input id="time" type="range" min="0" max="1000" step="1" value="0">
+          <small>0 até o impacto do projétil com arrasto selecionado</small>
+        </div>
+
+        <div class="buttons" aria-label="Controles de reprodução">
+          <button id="play" class="primary" type="button">Reproduzir</button>
+          <button id="pause" type="button">Pausar</button>
+          <button id="restart" type="button">Reiniciar</button>
+        </div>
+        <button id="restore" class="wide-button" type="button">Restaurar configuração inicial</button>
+        <button id="export" class="wide-button" type="button">Exportar gráficos PNG</button>
+        <a class="download" href="sketch.js" download="sketch.js">Baixar sketch.js completo</a>
+        <p class="status" id="status" role="status" aria-live="polite">Pronto para explorar.</p>
+      </aside>
+    </section>
+
+    <section class="below">
+      <article class="card info">
+        <h2>Modelo físico</h2>
+        <p class="equation">m <span>dv</span>/<span>dt</span> = −B |v| v − mg ŷ</p>
+        <p>Com <i>y</i> positivo para cima, as componentes da aceleração são <i>a</i><sub>x</sub> = −(B/m)|v|v<sub>x</sub> e <i>a</i><sub>y</sub> = −g − (B/m)|v|v<sub>y</sub>. O coeficiente <i>B</i> é controlado diretamente em kg/m; a massa permanece fixa em 17,6 kg e <i>g</i> = 9,8 m/s².</p>
+        <p id="method-note" class="note">Para B = 0, usa-se a solução analítica do lançamento ideal. Para B &gt; 0, a integração numérica usa Runge–Kutta de quarta ordem com passo de 0,005 s; o instante do impacto é refinado por interpolação no último passo.</p>
+      </article>
+      <article class="card info">
+        <h2>Resultados numéricos</h2>
+        <div class="results">
+          <div class="result"><small>Com arrasto · alcance</small><strong id="range-drag">—</strong></div>
+          <div class="result"><small>Com arrasto · altura máxima</small><strong id="height-drag">—</strong></div>
+          <div class="result"><small>Sem arrasto · alcance</small><strong id="range-vacuum">—</strong></div>
+          <div class="result"><small>Sem arrasto · altura máxima</small><strong id="height-vacuum">—</strong></div>
+          <div class="result"><small>Tempo até o impacto · com arrasto</small><strong id="flight-time">—</strong></div>
+          <div class="result"><small>Parâmetros fixos</small><strong>m = 17,6 kg · g = 9,8 m/s²</strong></div>
+        </div>
+      </article>
+      <article class="card info explore">
+        <h2>Como explorar</h2>
+        <ol>
+          <li>Observe como aumentar B muda o alcance, a altura máxima e o tempo de voo.</li>
+          <li>Compare as curvas com e sem arrasto para a mesma velocidade e o mesmo ângulo de lançamento.</li>
+          <li>Varie o ângulo entre 40° e 50°: qual valor produz o maior alcance neste intervalo para cada B?</li>
+          <li>Use a pausa e o controle de instante para comparar as posições nos gráficos no mesmo tempo.</li>
+        </ol>
+      </article>
+    </section>
+    <footer>Modelo idealizado: campo gravitacional uniforme, sem vento e sem efeito de sustentação. O solo é y = 0.</footer>
+  </main>
+</body>
+</html>
