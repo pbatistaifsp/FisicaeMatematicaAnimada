@@ -1,5 +1,21 @@
 [
   {
+    "titulo": "Pêndulo de Wilberforce",
+    "area": "Física",
+    "tema": "Cinemática e Dinâmica",
+    "palavrasChave": ["oscilações acopladas", "translação vertical", "torção", "acoplamento", "batimentos", "transferência de energia", "mola"],
+    "url": "./Pendulo_de_Wilberforce_/",
+    "dataInclusao": "2026-12-18"
+  },
+  {
+    "titulo": "Pêndulo Elástico",
+    "area": "Física",
+    "tema": "Cinemática e Dinâmica",
+    "palavrasChave": ["pêndulo elástico", "massa-mola", "oscilações acopladas", "ressonância", "movimento radial", "movimento angular", "integração numérica"],
+    "url": "./Pendulo_Elastico/",
+    "dataInclusao": "2026-12-18"
+  },
+  {
     "titulo": "Projéteis — Arrasto Quadrático",
     "area": "Física",
     "tema": "Cinemática e Dinâmica",
