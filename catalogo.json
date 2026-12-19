@@ -377,7 +377,7 @@
       "quadrados",
       "hexágonos"
     ],
-    "url": "https://construcao-recursiva-poligonos.pbatistaramos.chatgpt.site/",
+    "url": "./Construcao_Recursiva_Poligonos/",
     "dataInclusao": "2026-12-12"
   },
   {
@@ -391,7 +391,7 @@
       "fractal",
       "arte generativa"
     ],
-    "url": "https://construcao-recursiva-triangulos.pbatistaramos.chatgpt.site/",
+    "url": "./Construcao_Recursiva_Triangulos/",
     "dataInclusao": "2026-12-12"
   },
   {
@@ -1384,7 +1384,7 @@
       "quadrados",
       "tesselação"
     ],
-    "url": "https://truchet-rede-octagonal.pbatistaramos.chatgpt.site/",
+    "url": "./Truchet_Rede_Octagonal/",
     "dataInclusao": "2026-12-03"
   },
   {
@@ -1397,7 +1397,7 @@
       "tesselação",
       "padrões geométricos"
     ],
-    "url": "https://truchet-rede-hexagonal.pbatistaramos.chatgpt.site/",
+    "url": "./Truchet_Rede_Hexagonal/",
     "dataInclusao": "2026-12-03"
   },
   {
@@ -1410,7 +1410,7 @@
       "tesselação",
       "padrões geométricos"
     ],
-    "url": "https://truchet-rede-quadrada.pbatistaramos.chatgpt.site/",
+    "url": "./Truchet_Rede_Quadrada/",
     "dataInclusao": "2026-12-03"
   },
   {
