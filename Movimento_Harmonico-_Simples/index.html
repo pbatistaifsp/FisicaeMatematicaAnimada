@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Explore posição, velocidade e aceleração no movimento harmônico simples. Controles matemáticos, animação, zoom, camadas e exportação PNG.">
+  <title>Movimento Harmônico Simples — Explorador interativo</title>
+  <style>
+    html { background: #fff; }
+    body { margin: 0; padding: 0 18px 24px; font-family: Arial, sans-serif; color: #243044; }
+    canvas { max-width: 100%; }
+    button, input, select { font: inherit; }
+    button:focus-visible, input:focus-visible, select:focus-visible {
+      outline: 3px solid #2356a8; outline-offset: 3px;
+    }
+    #load-status { text-align: center; margin: 60px 0; }
+    #mhs-explorer { width: 100%; }
+    @media (max-width: 420px) {
+      #mhs-explorer th, #mhs-explorer td { padding: 6px 4px; font-size: 12px; }
+    }
+  </style>
+  <script defer src="vendor/p5.min.js"></script>
+  <script defer src="sketch.js"></script>
+  <script defer src="startup.js"></script>
+<style>html,body{background:#000!important;color-scheme:dark}</style></head>
+<body>
+  <p id="load-status" role="status">Carregando o explorador…</p>
+  <noscript>Ative o JavaScript para utilizar o explorador de movimento harmônico simples.</noscript>
+</body>
+</html>
