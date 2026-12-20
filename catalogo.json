@@ -8,7 +8,7 @@
     "dataInclusao": "2026-12-18"
   },
   {
-    "titulo": "Pêndulo Elástico",
+    "titulo": "Pêndulo elástico",
     "area": "Física",
     "tema": "Cinemática e Dinâmica",
     "palavrasChave": ["pêndulo elástico", "massa-mola", "oscilações acopladas", "ressonância", "movimento radial", "movimento angular", "integração numérica"],
@@ -530,7 +530,7 @@
     "dataInclusao": "2026-12-11"
   },
   {
-    "titulo": "Hipocicloide de N cúspides",
+    "titulo": "Hipociclóide de N cúspides",
     "area": "Matemática",
     "tema": "Ciclóides, Epiciclóides e Hipociclóides",
     "palavrasChave": [
@@ -546,7 +546,7 @@
     "dataInclusao": "2026-12-11"
   },
   {
-    "titulo": "Epicicloide de N cúspides",
+    "titulo": "Epiciclóide de N cúspides",
     "area": "Matemática",
     "tema": "Ciclóides, Epiciclóides e Hipociclóides",
     "palavrasChave": [
@@ -747,7 +747,7 @@
     "dataInclusao": "2026-12-10"
   },
   {
-    "titulo": "Hipocicloide",
+    "titulo": "Hipociclóide",
     "area": "Matemática",
     "tema": "Ciclóides, Epiciclóides e Hipociclóides",
     "palavrasChave": [
@@ -763,7 +763,7 @@
     "dataInclusao": "2026-12-10"
   },
   {
-    "titulo": "Epicicloide",
+    "titulo": "Epiciclóide",
     "area": "Matemática",
     "tema": "Ciclóides, Epiciclóides e Hipociclóides",
     "palavrasChave": [
@@ -962,7 +962,7 @@
     "dataInclusao": null
   },
   {
-    "titulo": "Movimento Harmônico Simples e Movimento Circular Uniforme",
+    "titulo": "Movimento harmônico simples e movimento circular uniforme",
     "area": "Física",
     "tema": "Oscilações",
     "palavrasChave": [
@@ -973,7 +973,7 @@
     "dataInclusao": null
   },
   {
-    "titulo": "Projéteis — MRU, queda livre e movimentos independentes",
+    "titulo": "Projéteis — Movimento retilíneo uniforme, queda livre e movimentos independentes",
     "area": "Física",
     "tema": "Movimento Retilíneo Uniforme e Queda Livre",
     "palavrasChave": [
