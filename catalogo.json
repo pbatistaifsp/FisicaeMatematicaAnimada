@@ -48,7 +48,7 @@
     "dataInclusao": "2026-12-17"
   },
   {
-    "titulo": "Oscilador Harmônico Forçado — Explorador Didático",
+    "titulo": "Oscilador harmônico forçado",
     "area": "Física",
     "tema": "Cinemática e Dinâmica",
     "palavrasChave": [
@@ -62,7 +62,7 @@
     "dataInclusao": "2026-12-16"
   },
   {
-    "titulo": "Oscilador Harmônico — Explorador Didático",
+    "titulo": "Oscilador harmônico",
     "area": "Física",
     "tema": "Cinemática e Dinâmica",
     "palavrasChave": [
@@ -77,7 +77,7 @@
     "dataInclusao": "2026-12-16"
   },
   {
-    "titulo": "Pêndulo amortecido — amplitudes arbitrárias",
+    "titulo": "Pêndulo amortecido — Amplitudes arbitrárias",
     "area": "Física",
     "tema": "Cinemática e Dinâmica",
     "palavrasChave": [
@@ -93,7 +93,7 @@
     "dataInclusao": "2026-12-15"
   },
   {
-    "titulo": "Pêndulo Simples — Amplitudes Arbitrárias",
+    "titulo": "Pêndulo simples — Amplitudes arbitrárias",
     "area": "Física",
     "tema": "Cinemática e Dinâmica",
     "palavrasChave": [
@@ -109,7 +109,7 @@
     "dataInclusao": "2026-12-15"
   },
   {
-    "titulo": "Queda dos corpos sob a influência da resistência do ar - dependência quadrática com a velocidade",
+    "titulo": "Queda dos corpos sob a influência da resistência do ar - Dependência quadrática com a velocidade",
     "area": "Física",
     "tema": "Cinemática e Dinâmica",
     "palavrasChave": [
@@ -126,7 +126,7 @@
     "dataInclusao": "2026-12-14"
   },
  {
-    "titulo": "Queda dos corpos sob a influência da resistência do ar - dependência linear com a velocidade",
+    "titulo": "Queda dos corpos sob a influência da resistência do ar - Dependência linear com a velocidade",
     "area": "Física",
     "tema": "Cinemática e Dinâmica",
     "palavrasChave": [
@@ -143,7 +143,7 @@
     "dataInclusao": "2026-12-14"
   },
   {
-    "titulo": "Anti-floco Ortogonal com Simetria Quádrupla",
+    "titulo": "Anti-floco Ortogonal com simetria quádrupla",
     "area": "Matemática",
     "tema": "Geometria Iterativa em Domínios Poligonais",
     "palavrasChave": [
@@ -157,7 +157,7 @@
     "dataInclusao": "2026-12-13"
   },
   {
-    "titulo": "Bulbos Fractais com Simetria Quíntupla",
+    "titulo": "Bulbos Fractais com simetria quíntupla",
     "area": "Matemática",
     "tema": "Geometria Iterativa em Domínios Poligonais",
     "palavrasChave": [
@@ -171,7 +171,7 @@
     "dataInclusao": "2026-12-13"
   },
   {
-    "titulo": "Fractal Heptagonal com Fronteira Dentada",
+    "titulo": "Fractal Heptagonal com fronteira dentada",
     "area": "Matemática",
     "tema": "Geometria Iterativa em Domínios Poligonais",
     "palavrasChave": [
@@ -185,7 +185,7 @@
     "dataInclusao": "2026-12-13"
   },
   {
-    "titulo": "Fronteira de Koch em Domínio Hexagonal",
+    "titulo": "Fronteira de Koch em domínio hexagonal",
     "area": "Matemática",
     "tema": "Geometria Iterativa em Domínios Poligonais",
     "palavrasChave": [
@@ -229,7 +229,7 @@
     "dataInclusao": "2026-12-14"
   },
   {
-    "titulo": "Subdivisão Heptagonal Recursiva",
+    "titulo": "Subdivisão heptagonal recursiva",
     "area": "Matemática",
     "tema": "Geometria Iterativa em Domínios Poligonais",
     "palavrasChave": [
@@ -243,7 +243,7 @@
     "dataInclusao": "2026-12-13"
   },
   {
-    "titulo": "Subdivisão Hexagonal Recursiva",
+    "titulo": "Subdivisão hexagonal recursiva",
     "area": "Matemática",
     "tema": "Geometria Iterativa em Domínios Poligonais",
     "palavrasChave": [
@@ -257,7 +257,7 @@
     "dataInclusao": "2026-12-13"
   },
   {
-    "titulo": "Subdivisão Pentagonal Recursiva",
+    "titulo": "Subdivisão pentagonal recursiva",
     "area": "Matemática",
     "tema": "Geometria Iterativa em Domínios Poligonais",
     "palavrasChave": [
@@ -271,7 +271,7 @@
     "dataInclusao": "2026-12-13"
   },
   {
-    "titulo": "Subdivisão Retangular Recursiva",
+    "titulo": "Subdivisão retangular recursiva",
     "area": "Matemática",
     "tema": "Geometria Iterativa em Domínios Poligonais",
     "palavrasChave": [
@@ -285,7 +285,7 @@
     "dataInclusao": "2026-12-13"
   },
   {
-    "titulo": "Subdivisão Triangular Recursiva",
+    "titulo": "Subdivisão triangular recursiva",
     "area": "Matemática",
     "tema": "Geometria Iterativa em Domínios Poligonais",
     "palavrasChave": [
@@ -299,7 +299,7 @@
     "dataInclusao": "2026-12-13"
   },
   {
-    "titulo": "Triângulo de Sierpiński por Espaço Negativo",
+    "titulo": "Triângulo de Sierpiński por espaço negativo",
     "area": "Matemática",
     "tema": "Geometria Iterativa em Domínios Poligonais",
     "palavrasChave": [
@@ -366,7 +366,7 @@
     "dataInclusao": "2026-12-12"
   },
   {
-    "titulo": "Construção Recursiva a partir de Polígonos",
+    "titulo": "Construção recursiva a partir de polígonos",
     "area": "Matemática",
     "tema": "Arte Generativa",
     "palavrasChave": [
@@ -381,7 +381,7 @@
     "dataInclusao": "2026-12-12"
   },
   {
-    "titulo": "Construção Recursiva a partir de Triângulos",
+    "titulo": "Construção recursiva a partir de triângulos",
     "area": "Matemática",
     "tema": "Arte Generativa",
     "palavrasChave": [
@@ -580,7 +580,7 @@
     "dataInclusao": "2026-12-11"
   },
   {
-    "titulo": "Hipérbole — diferença das distâncias aos focos",
+    "titulo": "Hipérbole — Diferença das distâncias aos focos",
     "area": "Matemática",
     "tema": "Cônicas",
     "palavrasChave": [
@@ -778,7 +778,7 @@
     "dataInclusao": "2026-12-10"
   },
   {
-    "titulo": "Epiciclo e o Movimento Retrógrado dos Planetas",
+    "titulo": "Epiciclo e o movimento retrógrado dos planetas",
     "area": "Física",
     "tema": "Astronomia",
     "palavrasChave": [
@@ -793,7 +793,7 @@
     "dataInclusao": "2026-12-09"
   },
   {
-    "titulo": "Saturno — modelos geocêntrico e heliocêntrico",
+    "titulo": "Saturno — Modelos geocêntrico e heliocêntrico",
     "area": "Física",
     "tema": "Astronomia",
     "palavrasChave": [
@@ -806,7 +806,7 @@
     "dataInclusao": "2026-12-09"
   },
   {
-    "titulo": "Marte e Júpiter — modelos geocêntrico e heliocêntrico",
+    "titulo": "Marte e Júpiter — Modelos geocêntrico e heliocêntrico",
     "area": "Física",
     "tema": "Astronomia",
     "palavrasChave": [
@@ -819,7 +819,7 @@
     "dataInclusao": "2026-12-09"
   },
   {
-    "titulo": "Mercúrio e Vênus - modelos geocêntrico e heliocêntrico",
+    "titulo": "Mercúrio e Vênus - Modelos geocêntrico e heliocêntrico",
     "area": "Física",
     "tema": "Astronomia",
     "palavrasChave": [
@@ -832,7 +832,7 @@
     "dataInclusao": "2026-12-08"
   },
   {
-    "titulo": "Marte, Júpiter e Saturno - modelo geocêntrico",
+    "titulo": "Marte, Júpiter e Saturno - Modelo geocêntrico",
     "area": "Física",
     "tema": "Astronomia",
     "palavrasChave": [
@@ -845,7 +845,7 @@
     "dataInclusao": "2026-12-08"
   },
   {
-    "titulo": "Mercúrio e Vênus — modelo geocêntrico",
+    "titulo": "Mercúrio e Vênus — Modelo geocêntrico",
     "area": "Física",
     "tema": "Astronomia",
     "palavrasChave": [
@@ -923,7 +923,7 @@
     "dataInclusao": "2026-12-05"
   },
   {
-    "titulo": "Queda Livre dos corpos — Galileu e Da Vinci",
+    "titulo": "Queda livre dos corpos — Galileu e Da Vinci",
     "area": "Física",
     "tema": "Movimento Retilíneo Uniforme e Queda Livre",
     "palavrasChave": [
@@ -950,7 +950,7 @@
     "dataInclusao": null
   },
   {
-    "titulo": "Oscilações perpendiculares — Elipse e Lissajous",
+    "titulo": "Oscilações perpendiculares — Elipse e curvas de Lissajous",
     "area": "Física",
     "tema": "Oscilações",
     "palavrasChave": [
@@ -962,7 +962,7 @@
     "dataInclusao": null
   },
   {
-    "titulo": "MHS e MCU — Projeções e oscilações",
+    "titulo": "Movimento Harmônico Simples e Movimento Circular Uniforme",
     "area": "Física",
     "tema": "Oscilações",
     "palavrasChave": [
@@ -973,7 +973,7 @@
     "dataInclusao": null
   },
   {
-    "titulo": "Projéteis — MRU, Queda livre e Movimentos independentes",
+    "titulo": "Projéteis — MRU, queda livre e movimentos independentes",
     "area": "Física",
     "tema": "Movimento Retilíneo Uniforme e Queda Livre",
     "palavrasChave": [
@@ -985,7 +985,7 @@
     "dataInclusao": null
   },
   {
-    "titulo": "Movimento em uma dimensão — MRU e MUA",
+    "titulo": "Movimento em uma dimensão — Movimentos uniforme e acelerado",
     "area": "Física",
     "tema": "Movimento Retilíneo Uniforme e Queda Livre",
     "palavrasChave": [
@@ -1051,7 +1051,7 @@
     "dataInclusao": "2026-12-06"
   },
   {
-    "titulo": "Cicloide — rolamento sem deslizamento",
+    "titulo": "Ciclóide",
     "area": "Matemática",
     "tema": "Ciclóides, Epiciclóides e Hipociclóides",
     "palavrasChave": [
@@ -1064,7 +1064,7 @@
     "dataInclusao": "2026-12-07"
   },
   {
-    "titulo": "Tautócrona — geometria e descida física",
+    "titulo": "Tautócrona",
     "area": "Matemática",
     "tema": "Ciclóides, Epiciclóides e Hipociclóides",
     "palavrasChave": [
@@ -1077,7 +1077,7 @@
     "dataInclusao": "2026-12-07"
   },
   {
-    "titulo": "Trocoide — translação e movimento circular",
+    "titulo": "Trocóide",
     "area": "Matemática",
     "tema": "Ciclóides, Epiciclóides e Hipociclóides",
     "palavrasChave": [
@@ -1090,7 +1090,7 @@
     "dataInclusao": "2026-12-07"
   },
   {
-    "titulo": "Braquistócrona — geração geométrica da cicloide",
+    "titulo": "Braquistócrona",
     "area": "Matemática",
     "tema": "Ciclóides, Epiciclóides e Hipociclóides",
     "palavrasChave": [
@@ -1116,7 +1116,7 @@
     "dataInclusao": "2026-12-06"
   },
   {
-    "titulo": "Epiciclo — Conceitos Fundamentais",
+    "titulo": "Epiciclo",
     "area": "Matemática",
     "tema": "Ciclóides, Epiciclóides e Hipociclóides",
     "palavrasChave": [
@@ -1128,7 +1128,7 @@
     "dataInclusao": null
   },
   {
-    "titulo": "Efeito Doppler, Ondas de Proa e Cone de Mach",
+    "titulo": "Efeito Doppler, ondas de proa e cone de Mach",
     "area": "Física",
     "tema": "Ondas",
     "palavrasChave": [
@@ -1164,7 +1164,7 @@
     "dataInclusao": null
   },
   {
-    "titulo": "Ondas estacionárias — extremidades fixa e livre",
+    "titulo": "Ondas estacionárias — Extremidades fixa e livre",
     "area": "Física",
     "tema": "Ondas",
     "palavrasChave": [
@@ -1177,7 +1177,7 @@
     "dataInclusao": null
   },
   {
-    "titulo": "Ondas estacionárias — extremidades livres",
+    "titulo": "Ondas estacionárias — Extremidades livres",
     "area": "Física",
     "tema": "Ondas",
     "palavrasChave": [
@@ -1190,7 +1190,7 @@
     "dataInclusao": null
   },
   {
-    "titulo": "Ondas estacionárias — extremidades fixas",
+    "titulo": "Ondas estacionárias — Extremidades fixas",
     "area": "Física",
     "tema": "Ondas",
     "palavrasChave": [
@@ -1203,7 +1203,7 @@
     "dataInclusao": null
   },
   {
-    "titulo": "Batimentos entre Ondas Harmônicas Progressivas",
+    "titulo": "Batimentos entre ondas harmônicas progressivas",
     "area": "Física",
     "tema": "Ondas",
     "palavrasChave": [
@@ -1215,7 +1215,7 @@
     "dataInclusao": null
   },
   {
-    "titulo": "Interferência entre Ondas Harmônicas Progressivas",
+    "titulo": "Interferência entre ondas harmônicas progressivas",
     "area": "Física",
     "tema": "Ondas",
     "palavrasChave": [
@@ -1227,7 +1227,7 @@
     "dataInclusao": null
   },
   {
-    "titulo": "Ondas Harmônicas Progressivas",
+    "titulo": "Ondas harmônicas progressivas",
     "area": "Física",
     "tema": "Ondas",
     "palavrasChave": [
@@ -1263,7 +1263,7 @@
     "dataInclusao": null
   },
   {
-    "titulo": "Ressonância na ausência de amortecimento",
+    "titulo": "Osiclações harmônicas forçadas - Ressonância",
     "area": "Física",
     "tema": "Oscilações",
     "palavrasChave": [
@@ -1274,7 +1274,7 @@
     "dataInclusao": null
   },
   {
-    "titulo": "Oscilações Harmônicas Forçadas e Amortecidas",
+    "titulo": "Oscilações harmônicas forçadas e amortecidas",
     "area": "Física",
     "tema": "Oscilações",
     "palavrasChave": [
@@ -1286,7 +1286,7 @@
     "dataInclusao": null
   },
   {
-    "titulo": "Oscilações Harmônicas Amortecidas",
+    "titulo": "Oscilações harmônicas amortecidas",
     "area": "Física",
     "tema": "Oscilações",
     "palavrasChave": [
@@ -1298,7 +1298,7 @@
     "dataInclusao": null
   },
   {
-    "titulo": "MHS Energia",
+    "titulo": "Movimento harmônico simples - Energia",
     "area": "Física",
     "tema": "Oscilações",
     "palavrasChave": [
@@ -1310,7 +1310,7 @@
     "dataInclusao": null
   },
   {
-    "titulo": "Movimento Harmônico Simples",
+    "titulo": "Movimento harmônico simples",
     "area": "Física",
     "tema": "Oscilações",
     "palavrasChave": [
@@ -1323,7 +1323,7 @@
     "dataInclusao": null
   },
   {
-    "titulo": "Oscilações Harmônicas",
+    "titulo": "Oscilações harmônicas",
     "area": "Física",
     "tema": "Oscilações",
     "palavrasChave": [
@@ -1374,7 +1374,7 @@
     "dataInclusao": "2026-12-04"
   },
   {
-    "titulo": "Ladrilhos de Truchet - rede octagonal",
+    "titulo": "Ladrilhos de Truchet - Rede octagonal",
     "area": "Matemática",
     "tema": "Arte generativa",
     "palavrasChave": [
@@ -1388,7 +1388,7 @@
     "dataInclusao": "2026-12-03"
   },
   {
-    "titulo": "Ladrilhos de Truchet - rede hexagonal",
+    "titulo": "Ladrilhos de Truchet - Rede hexagonal",
     "area": "Matemática",
     "tema": "Arte generativa",
     "palavrasChave": [
@@ -1401,7 +1401,7 @@
     "dataInclusao": "2026-12-03"
   },
   {
-    "titulo": "Ladrilhos de Truchet - rede quadrada",
+    "titulo": "Ladrilhos de Truchet - Rede quadrada",
     "area": "Matemática",
     "tema": "Arte generativa",
     "palavrasChave": [
@@ -1414,7 +1414,7 @@
     "dataInclusao": "2026-12-03"
   },
   {
-    "titulo": "Elipse — soma das distâncias aos focos",
+    "titulo": "Elipse — Soma das distâncias aos focos",
     "area": "Matemática",
     "tema": "Cônicas",
     "palavrasChave": [
@@ -1426,7 +1426,7 @@
     "dataInclusao": null
   },
   {
-    "titulo": "Elipse - distância à reta diretriz",
+    "titulo": "Elipse - Distância à reta diretriz",
     "area": "Matemática",
     "tema": "Cônicas",
     "palavrasChave": [
@@ -1439,7 +1439,7 @@
     "dataInclusao": null
   },
   {
-    "titulo": "Parábola - distância à reta diretriz",
+    "titulo": "Parábola - Distância à reta diretriz",
     "area": "Matemática",
     "tema": "Cônicas",
     "palavrasChave": [
@@ -1451,7 +1451,7 @@
     "dataInclusao": null
   },
   {
-    "titulo": "Tesselação envolvendo Octógonos e Quadrados no Disco de Poincaré",
+    "titulo": "Tesselação envolvendo octógonos e quadrados no Disco de Poincaré",
     "area": "Matemática",
     "tema": "Disco de Poincaré",
     "palavrasChave": [
@@ -1475,7 +1475,7 @@
     "dataInclusao": null
   },
   {
-    "titulo": "Quadrados no disco de Poincaré",
+    "titulo": "Tesselação envolvendo quadrados no disco de Poincaré",
     "area": "Matemática",
     "tema": "Disco de Poincaré",
     "palavrasChave": [
@@ -1487,7 +1487,7 @@
     "dataInclusao": null
   },
   {
-    "titulo": "Triângulos no disco de Poincaré",
+    "titulo": "Tesselação envolvendo triângulos no disco de Poincaré",
     "area": "Matemática",
     "tema": "Disco de Poincaré",
     "palavrasChave": [
@@ -1499,7 +1499,7 @@
     "dataInclusao": null
   },
   {
-    "titulo": "Hexágonos no disco de Poincaré",
+    "titulo": "Tesselação envolvendo hexágonos no disco de Poincaré",
     "area": "Matemática",
     "tema": "Disco de Poincaré",
     "palavrasChave": [
@@ -1511,7 +1511,7 @@
     "dataInclusao": null
   },
   {
-    "titulo": "Retângulos no disco de Poincaré",
+    "titulo": "Tesselação envolvendo retângulos no disco de Poincaré",
     "area": "Matemática",
     "tema": "Disco de Poincaré",
     "palavrasChave": [
@@ -1523,7 +1523,7 @@
     "dataInclusao": null
   },
   {
-    "titulo": "Hipérbole - distância à reta diretriz",
+    "titulo": "Hipérbole - Distância à reta diretriz",
     "area": "Matemática",
     "tema": "Cônicas",
     "palavrasChave": [
