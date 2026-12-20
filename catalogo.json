@@ -576,7 +576,7 @@
       "geratriz",
       "3D"
     ],
-    "url": "https://conicas-parabola-3d.pbatistaramos.chatgpt.site/",
+    "url": "./Conicas/",
     "dataInclusao": "2026-12-11"
   },
   {
@@ -592,7 +592,7 @@
       "assíntotas",
       "parametrização"
     ],
-    "url": "https://hiperbole-diferenca-distancias-focos.pbatistaramos.chatgpt.site/",
+    "url": "Hiperbole_Diferenca_Focos/",
     "dataInclusao": "2026-12-11"
   },
   {
@@ -608,7 +608,7 @@
       "lugar geométrico",
       "círculo auxiliar"
     ],
-    "url": "https://elipse-licao-esquecida-feynman.pbatistaramos.chatgpt.site/",
+    "url": "./Elipse_Feynmann/",
     "dataInclusao": "2026-12-11"
   },
   {
@@ -652,7 +652,7 @@
       "focos",
       "semieixos"
     ],
-    "url": "https://elipse-excentricidade.pbatistaramos.chatgpt.site/",
+    "url": "./Elipse_Excentricidade/",
     "dataInclusao": "2026-12-10"
   },
   {
@@ -1422,7 +1422,7 @@
       "focos",
       "distância focal"
     ],
-    "url": "https://elipse-soma-focal.pbatistaramos.chatgpt.site/",
+    "url": "./Elipse_Soma_Focal/",
     "dataInclusao": null
   },
   {
@@ -1435,7 +1435,7 @@
       "diretriz",
       "excentricidade"
     ],
-    "url": "https://elipse-diretriz-lateral.pbatistaramos.chatgpt.site/",
+    "url": "./Elipse_Diretriz/",
     "dataInclusao": null
   },
   {
@@ -1447,7 +1447,7 @@
       "parametrização",
       "coordenadas cartesianas"
     ],
-    "url": "https://parabola-cartesiana-parametrica.pbatistaramos.chatgpt.site/",
+    "url": "./Parabola_Soma_Focos/",
     "dataInclusao": null
   },
   {
