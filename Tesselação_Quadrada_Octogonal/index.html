@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Explore a projeção radial de quadrados e octógonos do plano para o disco de Poincaré.">
+  <title>Tesselação quadrada e octogonal</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="explorador.js"></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="masthead">
+      <div>
+        <h1>Tesselação quadrada e <span>octogonal</span></h1>
+        <p>Explore como uma grade de quadrados e octógonos se transforma no disco.</p>
+      </div>
+      <a class="source" href="https://editor.p5js.org/ppbr/sketches/geX6vRs3w" target="_blank" rel="noopener noreferrer">Sketch de referência</a>
+    </header>
+
+    <div class="workspace">
+      <section class="card visual" aria-labelledby="view-heading">
+        <header class="bar view-bar">
+          <h2 id="view-heading">Visualização</h2>
+          <fieldset class="segments" aria-label="Vista da construção">
+            <label><input type="radio" name="view" value="disk" checked><span>Disco</span></label>
+            <label><input type="radio" name="view" value="plane"><span>Plano</span></label>
+          </fieldset>
+        </header>
+        <div class="stage" id="stage">
+          <canvas id="drawing" tabindex="0" aria-label="Construção geométrica interativa" aria-describedby="probe-hint"></canvas>
+          <span class="stage-label" id="stage-label" aria-hidden="true">DISCO UNITÁRIO</span>
+        </div>
+        <footer class="view-footer">
+          <div class="probe-info">
+            <p id="probe-hint">Clique ou toque na figura para comparar a posição de um ponto nas duas vistas. Com a figura em foco, use as setas.</p>
+            <p id="probe-result" role="status" hidden></p>
+          </div>
+          <button id="clear-probe" class="small-button" type="button" hidden>Limpar ponto</button>
+        </footer>
+      </section>
+
+      <aside class="card controls" aria-labelledby="control-heading">
+        <header class="bar"><h2 id="control-heading">Controles</h2></header>
+        <div class="control-body">
+          <fieldset class="control-group">
+            <legend>Geometria</legend>
+            <label class="select-label" for="pattern">Arranjo das peças</label>
+            <select id="pattern">
+              <option value="original">Original, com sobreposições</option>
+              <option value="regular">Encaixe regular 4.8.8</option>
+            </select>
+
+            <div class="range-item">
+              <div class="range-label"><label for="size">Raio dos octógonos</label><output for="size" id="size-value">40</output></div>
+              <input id="size" type="range" min="20" max="60" step="2.5" value="40">
+            </div>
+            <div class="range-item">
+              <div class="range-label"><label for="scale">Escala radial</label><output for="scale" id="scale-value">4,0</output></div>
+              <input id="scale" type="range" min="0.5" max="8" step="0.1" value="4">
+            </div>
+          </fieldset>
+
+          <fieldset class="control-group appearance">
+            <legend>Aparência</legend>
+            <div class="choices">
+              <label><input id="outlines" type="checkbox" checked> Contornos</label>
+              <label><input id="guides" type="checkbox"> Guias</label>
+              <label><input id="dark" type="checkbox" checked> Fundo escuro da figura</label>
+            </div>
+            <div class="palette-row">
+              <div class="swatches" role="img" aria-label="Cores-base da adaptação Bauhaus: violeta, ciano e vermelho-alaranjado">
+                <i></i><i></i><i></i>
+              </div>
+              <button id="recolor" class="small-button" type="button">Novas cores</button>
+            </div>
+          </fieldset>
+        </div>
+        <div class="control-footer">
+          <p id="counts" class="counts" aria-live="polite"></p>
+          <div class="actions">
+            <button id="reset" type="button">Restaurar</button>
+            <button id="save" class="primary" type="button">Salvar PNG</button>
+          </div>
+          <p id="export-status" role="status" hidden></p>
+        </div>
+      </aside>
+    </div>
+
+    <section class="explanation" aria-labelledby="projection-heading">
+      <h2 id="projection-heading">Da grade ao disco</h2>
+      <div class="formula" aria-label="r igual à tangente hiperbólica de rô sobre dois"><var>r</var> = tanh(<var>ρ</var>/2)</div>
+      <p>A projeção preserva o ângulo polar. A distância no plano, multiplicada pela escala radial e dividida por 450, dá <var>ρ</var>. A fórmula leva esse valor a um raio <var>r</var> menor que 1. As bordas projetadas são, em geral, curvas distintas das geodésicas hiperbólicas.</p>
+    </section>
+  </main>
+</body>
+</html>
