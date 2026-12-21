@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Explore a tesselação de Penrose P3, geração por geração, a partir de triângulos de Robinson.">
+  <title>Penrose P3 · Explorador geométrico</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23192732'/%3E%3Cpath d='M32 7 52 27 32 57 12 27Z' fill='%23efb940' stroke='%23f6f3eb' stroke-width='2'/%3E%3Cpath d='M12 27h40' stroke='%23f6f3eb' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="masthead">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">✳</span><div><span class="eyebrow">LABORATÓRIO GEOMÉTRICO</span><h1>Penrose <em>P3</em></h1></div></div>
+      <span class="tag">Triângulos de Robinson</span>
+    </header>
+    <section class="workspace" aria-label="Explorador da tesselação">
+      <div class="stage-panel">
+        <div class="stage-top"><span class="stage-label">CONSTRUÇÃO · ROSETA DECAGONAL</span><span class="stage-step" id="stage-step">SEMENTE / 00</span></div>
+        <div class="canvas-wrap"><canvas id="tiling" aria-label="Tesselação de Penrose desenhada com triângulos agudos e obtusos" role="img"></canvas><div class="canvas-corner">36° <span>×</span> 10</div></div>
+        <div class="stage-bottom"><span>Roda: ampliar · Arraste: deslocar</span><button type="button" class="text-button" id="fit">Centralizar figura</button></div>
+      </div>
+      <aside class="side-panel">
+        <div class="side-header"><span class="eyebrow">SUBDIVISÃO</span><h2>Dez setores.<br><i>Infinitos detalhes.</i></h2><p>Comece com dez triângulos agudos ao redor do centro. Cada avanço substitui todos os triângulos por peças menores.</p></div>
+        <div class="readouts"><div><span>GERAÇÃO</span><strong id="generation">0 <small>/ 7</small></strong></div><div><span>TRIÂNGULOS</span><strong id="count">10</strong></div></div>
+        <div class="actions"><button type="button" id="next" class="primary">Avançar uma geração <span aria-hidden="true">↗</span></button><button type="button" id="reset" class="secondary" disabled>Reiniciar</button></div>
+        <p class="status" id="status" role="status" aria-live="polite">Configuração inicial: dez triângulos agudos, sem sobreposição.</p>
+        <div class="legend"><span class="eyebrow">LER A FIGURA</span><div><span class="swatch acute"></span><span>Agudo <small>36° · 72° · 72°</small></span></div><div><span class="swatch obtuse"></span><span>Obtuso <small>36° · 36° · 108°</small></span></div></div>
+        <div class="note"><span class="note-symbol">φ</span><p>Os novos vértices dividem lados na proporção <b>1/φ ≈ 0,618</b>. Um triângulo agudo gera dois; um obtuso gera três.</p></div>
+      </aside>
+    </section>
+    <footer><span>O desenho mostra os triângulos auxiliares da construção P3; pares compatíveis formam os losangos fino e espesso.</span><span>Geração limitada a 7 para manter a navegação fluida.</span></footer>
+  </main>
+</body>
+</html>

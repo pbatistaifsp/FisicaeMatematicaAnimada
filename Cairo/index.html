@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101923">
+  <meta name="description" content="Explorador interativo da tesselação pentagonal do Cairo, com navegação, camadas geométricas e paleta Bauhaus.">
+  <title>Explorador da Tesselação Pentagonal do Cairo</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <main class="workspace">
+    <header class="masthead">
+      <div>
+        <p class="eyebrow">Explorador geométrico</p>
+        <h1>Tesselação Pentagonal do Cairo</h1>
+      </div>
+      <div class="headline-data" aria-live="polite">
+        <span id="header-size">3 × 3 células</span>
+        <strong id="header-tiles">36 pentágonos</strong>
+      </div>
+    </header>
+
+    <div class="workgrid">
+      <section class="drawing-surface" aria-label="Visualização da tesselação">
+        <div class="canvas-toolbar">
+          <span>Arraste para deslocar · roda do mouse para ampliar</span>
+          <span id="zoom-value">100 px/unid.</span>
+        </div>
+        <canvas id="tiling" aria-label="Tesselação pentagonal do Cairo interativa"></canvas>
+        <div class="canvas-footer">
+          <span><i class="swatch warm"></i> amarelo e laranja</span>
+          <span><i class="swatch cool"></i> verde azulado</span>
+          <span><i class="ring triple"></i> encontro de três</span>
+          <span><i class="ring quadruple"></i> encontro de quatro</span>
+        </div>
+      </section>
+
+      <aside class="controls" aria-label="Controles da tesselação">
+        <section class="control-group">
+          <div class="group-heading"><h2>Malha</h2><span>máximo de 400 peças</span></div>
+          <div class="step-row">
+            <div><span class="step-name">Direção u</span><small>(L, L)</small></div>
+            <div class="stepper">
+              <button type="button" data-action="u-" aria-label="Diminuir células na direção u">−</button>
+              <output id="count-u">3</output>
+              <button type="button" data-action="u+" aria-label="Aumentar células na direção u">+</button>
+            </div>
+          </div>
+          <div class="step-row">
+            <div><span class="step-name">Direção v</span><small>(L, −L)</small></div>
+            <div class="stepper">
+              <button type="button" data-action="v-" aria-label="Diminuir células na direção v">−</button>
+              <output id="count-v">3</output>
+              <button type="button" data-action="v+" aria-label="Aumentar células na direção v">+</button>
+            </div>
+          </div>
+          <button type="button" class="reset-button" data-action="reset">Reiniciar em 3 × 3</button>
+        </section>
+
+        <section class="control-group">
+          <div class="group-heading"><h2>Vista</h2></div>
+          <div class="view-actions">
+            <button type="button" data-action="zoom-out" aria-label="Reduzir zoom">−</button>
+            <button type="button" data-action="zoom-in" aria-label="Ampliar zoom">+</button>
+            <button type="button" class="center-button" data-action="center">Centralizar</button>
+          </div>
+        </section>
+
+        <section class="control-group">
+          <div class="group-heading"><h2>Camadas</h2></div>
+          <div class="toggles">
+            <label><input type="checkbox" data-layer="vertices"><span>Vértices</span></label>
+            <label><input type="checkbox" data-layer="indices"><span>Índices</span></label>
+            <label><input type="checkbox" data-layer="celulas" checked><span>Células</span></label>
+            <label><input type="checkbox" data-layer="vetores"><span>Vetores u, v</span></label>
+            <label><input type="checkbox" data-layer="triplos" checked><span>Encontros de três</span></label>
+            <label><input type="checkbox" data-layer="quadruplos" checked><span>Encontros de quatro</span></label>
+          </div>
+        </section>
+
+        <section class="control-group palette-group">
+          <div class="group-heading"><h2>Paleta Bauhaus</h2></div>
+          <div class="mode-buttons" role="group" aria-label="Modo de coloração">
+            <button type="button" data-mode="orientacao" aria-pressed="true">Orientação</button>
+            <button type="button" data-mode="posicao" aria-pressed="false">Posição na célula</button>
+            <button type="button" data-mode="ruido" aria-pressed="false">Ruído suave</button>
+          </div>
+          <label class="slider-label" for="noise-scale"><span>Escala do ruído</span><output id="noise-value">0,45</output></label>
+          <input id="noise-scale" type="range" min="0.05" max="2.5" step="0.01" value="0.45">
+          <p class="hint">Escala baixa: manchas amplas. Escala alta: cores variam mais entre peças próximas.</p>
+        </section>
+
+        <section class="readout" aria-live="polite">
+          <div><span>Células</span><strong id="cells-readout">9</strong></div>
+          <div><span>Pentágonos gerados / esperados</span><strong id="tiles-readout">36 / 36</strong></div>
+          <div><span>Encontros de três / quatro</span><strong id="meetings-readout">24 / 13</strong></div>
+          <div><span>Arestas entre células</span><strong id="seams-readout">36</strong></div>
+          <div><span>Geometria</span><strong id="geometry-readout" class="good">OK</strong></div>
+        </section>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>
