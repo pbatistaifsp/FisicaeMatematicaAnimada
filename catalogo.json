@@ -1,4 +1,45 @@
 [
+   {
+    "titulo": "O problema de Kepler",
+    "area": "Física",
+    "tema": "O problema de dois corpos",
+    "palavrasChave": [
+      "gravitação",
+      "órbitas",
+      "centro de massa",
+      "massa reduzida",
+      "razão de massas",
+      "movimento relativo",
+      "mecânica orbital"
+    ],
+    "url": "https://problema-de-kepler-explorador.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-20"
+  },
+  {
+    "titulo": "Pêndulo cônico",
+    "area": "Física",
+    "tema": "Cinemática e Dinâmica",
+    "palavrasChave": [
+      "movimento circular uniforme",
+      "força centrípeta",
+      "tração",
+      "período",
+      "velocidade angular"
+    ],
+    "url": "https://pendulo-conico-explorador.pbatistaramos.chatgpt.site/",
+    "dataInclusao": "2026-12-20"
+  },
+  {
+    "titulo": "Pêndulo de Foucault",
+    "area": "Física",
+    "tema": "Cinemática e Dinâmica",
+    "palavrasChave": [
+      "rotação da Terra",
+      "precessão",
+      "latitude",
+      "efeito Coriolis",
+      "plano de oscilação"
+    ],
   {
     "titulo": "Pêndulo de Wilberforce",
     "area": "Física",
