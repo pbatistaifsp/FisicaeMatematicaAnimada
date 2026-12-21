@@ -1388,7 +1388,7 @@
       "geometria",
       "simetria"
     ],
-    "url": "https://tesselacao-kirsrhombille.pbatistaramos.chatgpt.site/",
+    "url": "./Kirsrhombille/",
     "dataInclusao": "2026-12-04"
   },
   {
@@ -1401,7 +1401,7 @@
       "pavimentação do plano",
       "simetria"
     ],
-    "url": "https://tesselacao-trihexagonal.pbatistaramos.chatgpt.site/",
+    "url": "./Trihexagonal/",
     "dataInclusao": "2026-12-04"
   },
   {
@@ -1414,7 +1414,7 @@
       "geometria",
       "simetria"
     ],
-    "url": "https://tesselacao-rhombille.pbatistaramos.chatgpt.site/",
+    "url": "./Rhombille/",
     "dataInclusao": "2026-12-04"
   },
   {
@@ -1588,7 +1588,7 @@
       "polígonos",
       "encaixe"
     ],
-    "url": "https://girih-editor-manual.pbatistaramos.chatgpt.site/",
+    "url": "./Girih/",
     "dataInclusao": null
   },
   {
@@ -1600,7 +1600,7 @@
       "triângulos",
       "quadrados"
     ],
-    "url": "https://snub-square-explorador.pbatistaramos.chatgpt.site/",
+    "url": "./Snub_Square/",
     "dataInclusao": null
   },
   {
@@ -1611,7 +1611,7 @@
       "pentágonos",
       "pavimentação"
     ],
-    "url": "https://cairo-pentagonal-explorer.pbatistaramos.chatgpt.site/",
+    "url": "./Cairo/",
     "dataInclusao": null
   },
   {
@@ -1624,7 +1624,7 @@
       "aperiodicidade",
       "geometria"
     ],
-    "url": "https://penrose-p3-robinson-explorador.pbatistaramos.chatgpt.site/",
+    "url": "./Penrose_P3/",
     "dataInclusao": null
   }
 ]
