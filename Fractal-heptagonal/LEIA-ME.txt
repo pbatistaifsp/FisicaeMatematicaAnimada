@@ -1,0 +1,8 @@
+Fractal Heptagonal com fronteira dentada — versão 1
+https://fractal-heptagonal-fronteira-dentada.pbatistaramos.chatgpt.site/
+
+Extraia a pasta completa. Abra dist/index.html no navegador.
+Edite dist/sketch.js para alterar o explorador. A biblioteca p5.js está em dist/vendor/p5.min.js.
+
+Para publicar no GitHub Pages, copie o conteúdo de dist para a pasta de publicação do explorador, incluindo a subpasta vendor. Mantenha os caminhos relativos.
+A configuração original do ChatGPT Sites está em .openai/hosting.json.
