@@ -1495,7 +1495,7 @@
     "dataInclusao": null
   },
   {
-    "titulo": "Tesselação envolvendo octógonos e quadrados no Disco de Poincaré",
+    "titulo": "Tesselação quadrada e octogonal",
     "area": "Matemática",
     "tema": "Disco de Poincaré",
     "palavrasChave": [
@@ -1503,11 +1503,11 @@
       "geometria",
       "paleta Bauhaus"
     ],
-    "url": "https://poincare-bauhaus.pbatistaramos.chatgpt.site/",
+    "url": "./Tesselação_Quadrada_Octogonal/",
     "dataInclusao": null
   },
   {
-    "titulo": "Ladrilhos de Truchet no disco de Poincaré",
+    "titulo": "Ladrilhos de Truchet",
     "area": "Matemática",
     "tema": "Disco de Poincaré",
     "palavrasChave": [
@@ -1515,11 +1515,11 @@
       "tesselação",
       "arte generativa"
     ],
-    "url": "https://truchet-disco-poincare.pbatistaramos.chatgpt.site/",
+    "url": "./Ladrilhos_de_Truchet/",
     "dataInclusao": null
   },
   {
-    "titulo": "Tesselação envolvendo quadrados no disco de Poincaré",
+    "titulo": "Tesselação quadrada",
     "area": "Matemática",
     "tema": "Disco de Poincaré",
     "palavrasChave": [
@@ -1527,11 +1527,11 @@
       "polígonos",
       "tesselação"
     ],
-    "url": "https://quadrados-disco-poincare.pbatistaramos.chatgpt.site/",
+   "url": "./Tesselação_Quadrada/",
     "dataInclusao": null
   },
   {
-    "titulo": "Tesselação envolvendo triângulos no disco de Poincaré",
+    "titulo": "Tesselação triangular",
     "area": "Matemática",
     "tema": "Disco de Poincaré",
     "palavrasChave": [
@@ -1539,11 +1539,11 @@
       "polígonos",
       "tesselação"
     ],
-    "url": "https://triangulos-disco-poincare.pbatistaramos.chatgpt.site/",
+    "url": "./Tesselação_Triangular/",
     "dataInclusao": null
   },
   {
-    "titulo": "Tesselação envolvendo hexágonos no disco de Poincaré",
+    "titulo": "Tesselação hexagonal",
     "area": "Matemática",
     "tema": "Disco de Poincaré",
     "palavrasChave": [
@@ -1551,11 +1551,11 @@
       "polígonos",
       "tesselação"
     ],
-    "url": "https://hexagonos-disco-poincare.pbatistaramos.chatgpt.site/",
+    "url": "./Tesselação_Hexagonal/",
     "dataInclusao": null
   },
   {
-    "titulo": "Tesselação envolvendo retângulos no disco de Poincaré",
+    "titulo": "Tesselação retangular",
     "area": "Matemática",
     "tema": "Disco de Poincaré",
     "palavrasChave": [
@@ -1563,7 +1563,7 @@
       "polígonos",
       "tesselação"
     ],
-    "url": "https://retangulos-disco-poincare.pbatistaramos.chatgpt.site/",
+    "url": "./Tesselação_Retangular/",
     "dataInclusao": null
   },
   {
