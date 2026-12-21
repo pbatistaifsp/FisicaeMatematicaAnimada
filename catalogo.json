@@ -1042,48 +1042,48 @@
     "dataInclusao": null
   },
   {
-    "titulo": "Mandalas gerados por círculos",
+    "titulo": "Mandalas geradas por círculos",
     "area": "Matemática",
-    "tema": "Mandala",
+    "tema": "Mandalas",
     "palavrasChave": [
       "mandalas",
       "simetria radial",
       "círculos",
       "superposição"
     ],
-    "url": "https://mandalas-circulos.pbatistaramos.chatgpt.site/",
+    "url": "./Mandalas_Circulos/",
     "dataInclusao": "2026-12-07"
   },
   {
-    "titulo": "Mandalas gerados por octógonos",
+    "titulo": "Mandalas geradas por octógonos",
     "area": "Matemática",
-    "tema": "Mandala",
+    "tema": "Mandalas",
     "palavrasChave": [
       "mandalas",
       "simetria radial",
       "octógonos",
       "polígonos"
     ],
-    "url": "https://mandalas-octogonos.pbatistaramos.chatgpt.site/",
+    "url": "./Mandalas_Octogonos/",
     "dataInclusao": "2026-12-07"
   },
   {
-    "titulo": "Mandalas gerados por hexágonos",
+    "titulo": "Mandalas geradas por hexágonos",
     "area": "Matemática",
-    "tema": "Mandala",
+    "tema": "Mandalas",
     "palavrasChave": [
       "mandalas",
       "simetria radial",
       "hexágonos",
       "polígonos"
     ],
-    "url": "https://mandalas-hexagonos.pbatistaramos.chatgpt.site/",
+    "url": "./Mandalas_Hexagonos/",
     "dataInclusao": "2026-12-07"
   },
   {
-    "titulo": "Mandalas gerados por polígonos",
+    "titulo": "Mandalas geradas por polígonos",
     "area": "Matemática",
-    "tema": "Mandala",
+    "tema": "Mandalas",
     "palavrasChave": [
       "mandalas",
       "polígonos",
@@ -1091,7 +1091,7 @@
       "rotação",
       "arte generativa"
     ],
-    "url": "https://mandalas-poligonos.pbatistaramos.chatgpt.site/",
+    "url": "./Mandalas_Poligonos/",
     "dataInclusao": "2026-12-06"
   },
   {
