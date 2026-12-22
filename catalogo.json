@@ -361,7 +361,7 @@
     "area": "Matemática",
     "tema": "Box Fractal",
     "palavrasChave": ["tapete autoafim", "autoafinidade", "recursão", "malha 3 × 2"],
-    "url": "https://self-affine-set-fractal.pbatistaramos.chatgpt.site/",
+     "url": "./Self_Affine_Set/",
     "dataInclusao": "2026-12-13"
   },
   {
@@ -369,7 +369,7 @@
     "area": "Matemática",
     "tema": "Box Fractal",
     "palavrasChave": ["tapete fractal", "cruz", "recursão", "máscaras de remoção", "malha 5 × 5"],
-    "url": "https://four-hole-cross-carpet-fractal.pbatistaramos.chatgpt.site/",
+     "url": "./Four_Hole_Cross_Carpet/",
     "dataInclusao": "2026-12-13"
   },
   {
@@ -377,7 +377,7 @@
     "area": "Matemática",
     "tema": "Box Fractal",
     "palavrasChave": ["cruz de Jerusalém", "recursão", "autossimilaridade", "malha 5 × 5"],
-    "url": "https://jerusalem-cross-fractal.pbatistaramos.chatgpt.site/",
+     "url": "./Jerusalem_Cross/",
     "dataInclusao": "2026-12-13"
   },
   {
@@ -391,7 +391,7 @@
       "malha 3 × 3",
       "sete células"
     ],
-    "url": "https://h-i-rivera-fractal.pbatistaramos.chatgpt.site/",
+     "url": "./HI_Rivera/",
     "dataInclusao": "2026-12-12"
   },
   {
@@ -406,7 +406,7 @@
       "cruz",
       "diagonais"
     ],
-    "url": "https://vicsek-fractal.pbatistaramos.chatgpt.site/",
+     "url": "./Vicsek/",
     "dataInclusao": "2026-12-12"
   },
   {
@@ -450,7 +450,7 @@
       "pontos médios",
       "baricentro"
     ],
-    "url": "https://sierpinski-triangle-fractal.pbatistaramos.chatgpt.site/",
+     "url": "./Triangulo_Serpinski/",
     "dataInclusao": "2026-12-12"
   },
   {
@@ -465,7 +465,7 @@
       "malha 3 × 3",
       "malha 4 × 4"
     ],
-    "url": "https://sierpinski-carpet-fractal.pbatistaramos.chatgpt.site/",
+     "url": "./Sierpinski_Carpet/",
     "dataInclusao": "2026-12-12"
   },
   {
@@ -480,7 +480,7 @@
       "gerações",
       "fator de escala"
     ],
-    "url": "https://h-tree-fractal.pbatistaramos.chatgpt.site/",
+     "url": "./H_Tree/",
     "dataInclusao": "2026-12-12"
   },
   {
@@ -495,7 +495,7 @@
       "gerações",
       "fator de escala"
     ],
-    "url": "https://t-square-fractal.pbatistaramos.chatgpt.site/",
+     "url": "./T_Square/",
     "dataInclusao": "2026-12-11"
   },
   {
