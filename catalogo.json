@@ -1,5 +1,57 @@
 [
   {
+    "titulo": "A equação de Kepler — Construção da órbita elíptica a partir da solução numérica",
+    "area": "Física",
+    "tema": "As leis de Kepler",
+    "palavrasChave": [
+      "resolução gráfica",
+      "método de Newton",
+      "anomalia média",
+      "anomalia excêntrica",
+      "semieixo maior",
+      "excentricidade",
+      "órbita elíptica",
+      "periélio",
+      "afélio"
+    ],
+    "url": "https://Equaçao_Kepler_Grafica_Numerica/",
+    "dataInclusao": "2026-12-25"
+  },
+  {
+    "titulo": "A equação de Kepler - Anomalias orbitais",
+    "area": "Física",
+    "tema": "As leis de Kepler",
+    "palavrasChave": [
+      "anomalia média",
+      "anomalia excêntrica",
+      "anomalia verdadeira",
+      "equação de Kepler",
+      "excentricidade",
+      "órbita elíptica",
+      "periélio",
+      "afélio"
+    ],
+    "url": "Equaçao_Kepler_Anomalias/",
+    "dataInclusao": "2026-12-24"
+  },
+  {
+    "titulo": "A órbita de Oumuamua",
+    "area": "Física",
+    "tema": "O problema de dois corpos",
+    "palavrasChave": [
+      "A órbita de Oumuamua",
+      "órbita de 'Oumuamua",
+      "1I/ʻOumuamua",
+      "objeto interestelar",
+      "trajetória hiperbólica",
+      "excentricidade",
+      "gravitação",
+      "Sol"
+    ],
+    "url": "A_Orbita_de_Oumuamua",
+    "dataInclusao": "2026-12-23"
+  },
+  {
     "titulo": "A equação de Kepler e a órbita de Marte",
     "area": "Física",
     "tema": "As leis de Kepler",
