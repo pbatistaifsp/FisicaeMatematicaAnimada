@@ -1,0 +1,5 @@
+p5.js 1.11.10
+Copyright Processing Foundation and contributors.
+Distributed under GNU Lesser General Public License version 2.1.
+Project and corresponding source: https://github.com/processing/p5.js
+See LICENSE-LGPL-2.1.txt.
