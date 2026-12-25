@@ -1,0 +1,4 @@
+# Equação de Kepler — extensão orbital
+Base: kepler_corrigido/sketch.js. p5.js 1.11.3, conforme index.html. Substitua sketch.js no editor ou execute index.html por servidor local com acesso ao CDN.
+Modo 5: elipse heliocêntrica, posições discretas de igual intervalo temporal, seleção de raiz, raio vetor, segundo foco, periélio e afélio. Escolha soluções gráficas ou Newton. Semieixo maior a=1 inicialmente, intervalo 0,5–3, passo 0,1; comprimento arbitrário. T e a independentes (modelo cinemático, não ajuste gravitacional). Equações na faixa inferior do canvas; exportação PNG inclui a faixa. Animação percorre os pontos discretos.
+Testes Node.js: sintaxe aprovada; 245 soluções idênticas à base; 735 posições testadas (a=0,5;1;3), erro máximo |hypot(x,y)-r| 1,7764e-15; erro máximo da equação normalizada da elipse 6,6614e-16. Inclui e=0 nos testes internos. Navegador, exportações e comparação com link externo não executados. Nenhuma hospedagem realizada.
