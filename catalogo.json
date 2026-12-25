@@ -14,7 +14,7 @@
       "periélio",
       "afélio"
     ],
-    "url": "https://Equaçao_Kepler_Grafica_Numerica/",
+    "url": "./Equaçao_Kepler_Grafica_Numerica/",
     "dataInclusao": "2026-12-25"
   },
   {
@@ -31,7 +31,7 @@
       "periélio",
       "afélio"
     ],
-    "url": "Equaçao_Kepler_Anomalias/",
+    "url": "./Equaçao_Kepler_Anomalias/",
     "dataInclusao": "2026-12-24"
   },
   {
@@ -48,7 +48,7 @@
       "gravitação",
       "Sol"
     ],
-    "url": "A_Orbita_de_Oumuamua",
+    "url": "./A_Orbita_de_Oumuamua/",
     "dataInclusao": "2026-12-23"
   },
   {
