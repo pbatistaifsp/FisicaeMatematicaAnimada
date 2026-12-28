@@ -1,5 +1,21 @@
 [
   {
+    "titulo": "Projéteis — Arrasto linear",
+    "area": "Física",
+    "tema": "Cinemática e Dinâmica",
+    "palavrasChave": [
+      "resistência do ar",
+      "arrasto linear",
+      "lançamento oblíquo",
+      "trajetória",
+      "alcance",
+      "velocidade inicial",
+      "ângulo de lançamento"
+    ],
+    "url": "./Projeteis_Arrasto_Linear/",
+    "dataInclusao": "2026-12-28"
+  },
+  {
     "titulo": "A equação de Kepler — Construção da órbita elíptica a partir da solução numérica",
     "area": "Física",
     "tema": "As leis de Kepler",
