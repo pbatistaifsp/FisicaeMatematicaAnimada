@@ -9,7 +9,7 @@
   k é o coeficiente quadrático por unidade de massa, em m^-1. No notebook,
   B = -1/2 C rho A e a aceleração do arrasto é escrita para m = 1 kg.
   A relação usada aqui é k = |B|/m. Com os dados do notebook, k ≈ 0,20034 m^-1;
-  a malha de controle de 0,05 usa k = 0,20 m^-1 como valor inicial próximo.
+  a malha de controle de 0,02 usa k = 0,20 m^-1 como valor inicial próximo.
 */
 
 // -----------------------------------------------------------------------------
@@ -18,16 +18,12 @@
 const G = 9.8;                 // aceleração gravitacional (m/s²)
 const Y0 = 100;                // altura inicial (m)
 const DELTA_T_ODD = 1;         // intervalos iguais para a lei de Galileu (s)
-const K_STEP = 0.05;            // passo do coeficiente quadrático (m⁻¹)
-const K_MAX_INDEX = 20;         // k varia de 0,00 a 1,00 m⁻¹
 const SPEED_STEP = 0.05;        // passo da velocidade da animação
 const SPEED_MAX_INDEX = 20;     // velocidade varia de 0,05× a 1,00×
 
 let kDrag = 0.20;               // coeficiente quadrático por unidade de massa (m⁻¹)
 let animationSpeed = 1.00;      // fator de velocidade da animação
 let showGalileo = true;
-let showDrag15 = true;
-let showDrag10 = true;
 let showDrag0 = true;
 let isPlaying = false;
 let simTime = 0;
@@ -53,8 +49,8 @@ const PALETTE = {
 
 const SERIES = [
   { id: 'galileo', label: 'Queda livre, v₀ = 0', color: PALETTE.red, initialDownSpeed: 0, drag: false },
-  { id: 'drag15', label: 'Arrasto quadrático, v₀ = −15 m/s', color: PALETTE.blue, initialDownSpeed: 15, drag: true },
-  { id: 'drag10', label: 'Arrasto quadrático, v₀ = −10 m/s', color: PALETTE.yellow, initialDownSpeed: 10, drag: true },
+  { id: 'variable', color: PALETTE.yellow, initialDownSpeed: 10, drag: true,
+    get label() { return `Arrasto quadrático, v₀ = −${this.initialDownSpeed} m/s`; } },
   { id: 'drag0', label: 'Arrasto quadrático, v₀ = 0', color: PALETTE.teal, initialDownSpeed: 0, drag: true }
 ];
 
@@ -153,10 +149,15 @@ function impactTime(series) {
 function selectedSeries() {
   const selected = [];
   if (showGalileo) selected.push(SERIES[0]);
-  if (showDrag15) selected.push(SERIES[1]);
-  if (showDrag10) selected.push(SERIES[2]);
-  if (showDrag0) selected.push(SERIES[3]);
-  return selected.length ? selected : [SERIES[0]];
+  selected.push(SERIES[1]);
+  if (showDrag0) selected.push(SERIES[2]);
+  return selected;
+}
+
+function updateLegend() {
+  document.getElementById('fa-legend').innerHTML = selectedSeries().map(s =>
+    `<span><i class="fa-swatch" style="background:${s.color}"></i>${s.label}</span>`
+  ).join('');
 }
 
 function endTime() {
@@ -185,9 +186,9 @@ function installStyles() {
     .fa-head p { max-width:1100px; margin:0; color:${PALETTE.muted}; line-height:1.55; font-size:16px; }
     .fa-layout { display:grid; grid-template-columns:minmax(0,2.15fr) minmax(290px,.9fr); gap:18px; align-items:start; }
     .fa-card { background:${PALETTE.panel}; border:1px solid ${PALETTE.border}; border-radius:12px; padding:16px; }
-    .fa-chart-card { padding:10px; }
-    #fa-canvas-holder { width:100%; }
-    #fa-canvas-holder canvas { display:block; width:100% !important; height:auto !important; border-radius:8px; }
+    .fa-chart-card { padding:0; border:0; min-width:0; position:relative; }
+    #fa-canvas-holder { width:100%; position:relative; }
+    #fa-canvas-holder canvas { position:absolute; inset:0; display:block; width:100% !important; height:100% !important; border-radius:8px; }
     .fa-card h2 { margin:0 0 12px; font-size:18px; }
     .fa-group { border-top:1px solid ${PALETTE.border}; margin-top:13px; padding-top:13px; }
     .fa-label { display:flex; justify-content:space-between; align-items:baseline; gap:10px; margin-bottom:7px; font-weight:700; }
@@ -196,8 +197,8 @@ function installStyles() {
     input[type=range] { width:100%; accent-color:${PALETTE.yellow}; }
     .fa-check { display:flex; align-items:flex-start; gap:9px; margin:10px 0; line-height:1.4; font-size:14px; }
     .fa-check input { margin-top:3px; accent-color:${PALETTE.red}; }
-    .fa-check.blue input { accent-color:${PALETTE.blue}; }
-    .fa-check.yellow input { accent-color:${PALETTE.yellow}; }
+    .fa-stops { display:flex; justify-content:space-between; font-size:13px; color:${PALETTE.muted}; }
+    #fa-v0-value { white-space:nowrap; }
     .fa-check.teal input { accent-color:${PALETTE.teal}; }
     .fa-buttons { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
     .fa-buttons button, .fa-action { min-height:40px; padding:9px 8px; border-radius:7px; border:1px solid #4a5967;
@@ -208,7 +209,7 @@ function installStyles() {
     .fa-metric { min-width:0; padding:9px; border-radius:8px; background:${PALETTE.panelDeep}; }
     .fa-metric small { display:block; margin-bottom:4px; color:${PALETTE.muted}; font-size:12px; }
     .fa-metric strong { font-size:14px; font-variant-numeric:tabular-nums; }
-    .fa-legend { display:flex; flex-wrap:wrap; gap:10px 16px; margin:10px 6px 2px; color:#e3e8ed; font-size:13px; }
+    .fa-legend { display:flex; flex-wrap:wrap; gap:10px 16px; padding:12px 14px; color:#e3e8ed; font-size:13px; }
     .fa-legend span { display:flex; align-items:center; gap:7px; }
     .fa-swatch { display:inline-block; width:12px; height:12px; border-radius:50%; }
     .fa-below { display:grid; grid-template-columns:1.1fr 1fr; gap:18px; margin-top:18px; }
@@ -233,28 +234,29 @@ function buildInterface() {
   hostRoot.id = 'fall-app';
   hostRoot.innerHTML = `
     <header class="fa-head">
-      <h1>Queda de Galileu e resistência do ar quadrática</h1>
-      <p>Compare a queda livre a partir do repouso — que evidencia a lei dos números ímpares — com três quedas sob arrasto quadrático, iniciadas com velocidades diferentes. As trajetórias compartilham a mesma escala de tempo.</p>
+      <h1>Queda dos corpos sob a influência da resistência do ar - Arrasto quadrático</h1>
+      <p>Compare a queda livre a partir do repouso — que evidencia a lei dos números ímpares — com duas quedas sob arrasto quadrático. Uma parte do repouso e a outra tem velocidade inicial ajustável. As trajetórias compartilham a mesma escala de tempo.</p>
     </header>
     <section class="fa-layout">
       <div class="fa-card fa-chart-card">
         <div id="fa-canvas-holder"></div>
-        <div class="fa-legend" aria-label="Legenda dos gráficos">
-          ${SERIES.map(s => `<span><i class="fa-swatch" style="background:${s.color}"></i>${s.label}</span>`).join('')}
-        </div>
+        <div id="fa-legend" class="fa-legend" aria-label="Legenda dos gráficos"></div>
       </div>
       <aside class="fa-card" aria-label="Controles do explorador">
         <h2>Controles</h2>
         <div class="fa-group">
           <div class="fa-label"><label for="fa-k">Coeficiente quadrático por unidade de massa k</label><output id="fa-k-value" class="fa-value">0,20 m⁻¹</output></div>
-          <input id="fa-k" type="range" min="0" max="${K_MAX_INDEX}" step="1" value="4" aria-label="k de zero a um por passo de 0,05 metro inverso">
-          <p class="fa-help">Faixa: 0 a 1 m⁻¹, passo 0,05 m⁻¹. No notebook, k = |B|/m ≈ 0,20034 m⁻¹; o valor inicial do controle é 0,20 m⁻¹.</p>
+          <input id="fa-k" type="range" min="0.02" max="0.20" step="0.02" value="${kDrag}" aria-describedby="fa-k-help">
+          <p class="fa-help" id="fa-k-help">Faixa de 0,02 a 0,20 m⁻¹, com passo de 0,02 m⁻¹. No notebook, k = |B|/m ≈ 0,20034 m⁻¹; o valor inicial do controle é 0,20 m⁻¹.</p>
         </div>
         <div class="fa-group">
-          <strong>Trajetórias visíveis</strong>
+          <div class="fa-label"><label for="fa-v0">Velocidade inicial v₀ com arrasto</label><output id="fa-v0-value" for="fa-v0" class="fa-value">−10 m/s</output></div>
+          <input id="fa-v0" type="range" min="10" max="30" step="10" value="10" aria-valuetext="−10 m/s">
+          <div class="fa-stops" aria-hidden="true"><span>−10</span><span>−20</span><span>−30</span></div>
+        </div>
+        <div class="fa-group">
+          <strong>Trajetórias de comparação</strong>
           <label class="fa-check"><input id="fa-galileo" type="checkbox" checked><span>Queda livre, v₀ = 0 (lei dos números ímpares)</span></label>
-          <label class="fa-check blue"><input id="fa-drag15" type="checkbox" checked><span>Arrasto quadrático, v₀ = −15 m/s</span></label>
-          <label class="fa-check yellow"><input id="fa-drag10" type="checkbox" checked><span>Arrasto quadrático, v₀ = −10 m/s</span></label>
           <label class="fa-check teal"><input id="fa-drag0" type="checkbox" checked><span>Arrasto quadrático, v₀ = 0</span></label>
         </div>
         <div class="fa-group">
@@ -305,32 +307,32 @@ function buildInterface() {
 function bindControls() {
   const kSlider = document.getElementById('fa-k');
   const speedSlider = document.getElementById('fa-speed');
-  const modelInputs = [
-    ['fa-galileo', 'galileo'], ['fa-drag15', 'drag15'],
-    ['fa-drag10', 'drag10'], ['fa-drag0', 'drag0']
-  ];
+  const v0Slider = document.getElementById('fa-v0');
+  updateLegend();
+  v0Slider.addEventListener('input', () => {
+    // O controle mede u₀ = −v₀, positivo para baixo.
+    SERIES[1].initialDownSpeed = Number(v0Slider.value);
+    const label = `−${v0Slider.value} m/s`;
+    document.getElementById('fa-v0-value').textContent = label;
+    v0Slider.setAttribute('aria-valuetext', label);
+    updateLegend();
+    resetAnimation();
+  });
 
   kSlider.addEventListener('input', () => {
-    kDrag = Number(kSlider.value) * K_STEP;
+    kDrag = Number(kSlider.value);
     document.getElementById('fa-k-value').textContent = `${kDrag.toFixed(2).replace('.', ',')} m⁻¹`;
     resetAnimation();
   });
 
-  modelInputs.forEach(([elementId, key]) => {
-    document.getElementById(elementId).addEventListener('change', event => {
-      const flags = { galileo: showGalileo, drag15: showDrag15, drag10: showDrag10, drag0: showDrag0 };
-      flags[key] = event.target.checked;
-      if (!Object.values(flags).some(Boolean)) {
-        event.target.checked = true;
-        flags[key] = true;
-      }
-      showGalileo = flags.galileo;
-      showDrag15 = flags.drag15;
-      showDrag10 = flags.drag10;
-      showDrag0 = flags.drag0;
+  for (const id of ['fa-galileo', 'fa-drag0']) {
+    document.getElementById(id).addEventListener('change', event => {
+      if (id === 'fa-galileo') showGalileo = event.target.checked;
+      else showDrag0 = event.target.checked;
+      updateLegend();
       resetAnimation();
     });
-  });
+  }
 
   speedSlider.addEventListener('input', () => {
     animationSpeed = Number(speedSlider.value) * SPEED_STEP;
@@ -424,7 +426,7 @@ function plotY(plot, value) {
 function drawPlotFrame(plot) {
   push();
   noStroke(); fill(PALETTE.panel); rect(plot.x, plot.y, plot.w, plot.h, 8);
-  fill(PALETTE.text); textStyle(BOLD); textSize(14); textAlign(LEFT, TOP); text(plot.title, plot.x + 12, plot.y + 8);
+  fill(PALETTE.text); textStyle(BOLD); textSize(14); textAlign(LEFT, TOP); text(textWidth(plot.title) > plot.w - 24 ? plot.title.split(" — ")[0] : plot.title, plot.x + 12, plot.y + 8);
   textStyle(NORMAL);
 
   stroke(PALETTE.grid); strokeWeight(1);
@@ -499,17 +501,24 @@ function velocityPlotMaximum() {
 // -----------------------------------------------------------------------------
 function setup() {
   buildInterface();
-  const initialWidth = Math.max(360, canvasHolder.clientWidth || 820);
-  const plotCanvas = createCanvas(initialWidth, 680);
+  const controls = document.querySelector('.fa-layout > aside');
+  // Dois gráficos empilhados, cada um com 35% da altura dos controles.
+  const canvasHeight = () => controls.getBoundingClientRect().height * 0.70;
+  const initialHeight = canvasHeight();
+  canvasHolder.style.height = initialHeight + 'px';
+  const plotCanvas = createCanvas(canvasHolder.clientWidth, Math.round(initialHeight));
   plotCanvas.parent(canvasHolder);
   pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
   textFont('Arial');
 
   const observer = new ResizeObserver(() => {
-    if (!canvasHolder) return;
-    const nextWidth = Math.max(320, Math.floor(canvasHolder.clientWidth));
-    if (Math.abs(width - nextWidth) > 2) resizeCanvas(nextWidth, 680);
+    const h = canvasHeight();
+    const w = canvasHolder.clientWidth;
+    if (!w || !h) return;
+    if (canvasHolder.style.height !== h + 'px') canvasHolder.style.height = h + 'px';
+    if (width !== w || height !== Math.round(h)) resizeCanvas(w, Math.round(h), true);
   });
+  observer.observe(controls, {box: 'border-box'});
   observer.observe(canvasHolder);
 }
 
@@ -528,6 +537,7 @@ function draw() {
   }
 
   const pad = 7;
+  const half = height / 2;
   const plotWidth = width - 2 * pad;
   const maxT = Math.max(0.01, endTime());
   const velocityMax = velocityPlotMaximum();
@@ -535,12 +545,12 @@ function draw() {
   for (let v = 0; v <= velocityMax; v += velocityMax / 5) velocityTicks.push(v);
 
   const altitudePlot = makePlot(
-    pad, 7, plotWidth, 318,
-    'Altura y(t) — comparação das quatro trajetórias',
+    pad, pad, plotWidth, half - 2 * pad,
+    'Altura y(t) — comparação das trajetórias',
     'y (m)', 0, Y0, [0, 20, 40, 60, 80, 100], maxT, 'tempo t (s)'
   );
   const speedPlot = makePlot(
-    pad, 335, plotWidth, 318,
+    pad, half + pad, plotWidth, half - 2 * pad,
     'Velocidade de queda −v(t)',
     '−v (m/s)', 0, velocityMax, velocityTicks, maxT, 'tempo t (s)'
   );
@@ -560,10 +570,4 @@ function draw() {
   }
 
   updateReadouts(false);
-}
-
-function windowResized() {
-  if (!canvasHolder) return;
-  const nextWidth = Math.max(320, Math.floor(canvasHolder.clientWidth));
-  resizeCanvas(nextWidth, 680);
 }

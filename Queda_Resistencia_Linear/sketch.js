@@ -24,7 +24,7 @@ function laboratorio(){
  html,body{margin:0;background:#090f18;color:#eff5fc;color-scheme:dark}
  #queda,#queda *{box-sizing:border-box}
  #queda{max-width:1290px;margin:auto;padding:28px 4%;font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
- #queda h1{font-size:clamp(25px,2.75vw,39px);line-height:1.13;letter-spacing:-.035em;margin:10px 0 13px;text-wrap:balance}
+ #queda h1{font-size:clamp(25px,2.75vw,39px);line-height:1.13;letter-spacing:-.035em;margin:10px 0 13px;white-space:nowrap}
  #queda small{font-size:11px;letter-spacing:2px;color:#76caff;font-weight:750}
  #queda p{color:#b7c6d9;margin:8px 0 16px}
  #queda h2{font-size:18px;letter-spacing:-.02em;margin:0 0 13px}
@@ -57,7 +57,7 @@ function laboratorio(){
  @media(max-width:920px){#queda .layout,#queda .below{grid-template-columns:1fr}#queda{padding:16px 3%}#queda .plot{padding:7px}}
  </style>
  <small>FÍSICA &nbsp; / &nbsp; CINEMÁTICA</small>
- <h1>Queda dos corpos sob a influência da resistência do ar - baixas velocidades</h1>
+ <h1>Queda dos corpos sob a influência da resistência do ar - Arrasto linear.</h1>
  <p>Compare dois corpos soltos do repouso a 495 m do solo. Varie o arrasto e observe como mudam a velocidade e o tempo de queda.</p>
  <div class="layout"><article class="plot">
  <div class="key"><span style="--c:${red}">Queda livre</span><span style="--c:${blue}">Com resistência</span><span style="--c:${gold}">Intervalos de 1 s</span></div>
@@ -82,6 +82,20 @@ function laboratorio(){
  <p>O sentido positivo é para cima. Na descida, v é negativa e o arrasto aponta para cima. B é o coeficiente de arrasto por unidade de massa. A aproximação linear vale quando a força de resistência é proporcional à velocidade. A altura de 495 m é ilustrativa e não garante esse regime durante toda a queda.</p>
  <p>Com B = 0, v = −gt e y = 495 − ½gt². Aumente B até 1 s⁻¹. Como a aproximação da velocidade limite afeta a inclinação da curva de altura?</p></article></div>`;
  document.body.append(root);
+ const titulo=root.querySelector('h1');
+ const faixa=document.createRange();
+ faixa.selectNodeContents(titulo);
+ function ajustarTitulo(){
+   const largura=titulo.clientWidth;
+   if(!largura)return;
+   titulo.style.removeProperty('font-size');
+   const tamanho=parseFloat(getComputedStyle(titulo).fontSize);
+   const texto=faixa.getBoundingClientRect().width;
+   if(texto>largura-2)titulo.style.fontSize=(tamanho*(largura-2)/texto)+'px';
+ }
+ ajustarTitulo();
+ new ResizeObserver(ajustarTitulo).observe(root);
+ document.fonts.ready.then(ajustarTitulo);
  const visible=i=>el(i).checked;
  function pause(){playing=false;el('play').textContent='▶ Reproduzir';noLoop()}
  function sync(){
