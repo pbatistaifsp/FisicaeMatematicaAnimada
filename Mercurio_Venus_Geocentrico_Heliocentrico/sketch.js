@@ -8,7 +8,7 @@
 const GH=Object.freeze({r1:1,r2:.72,r3:.39,w1:1,w2:13/8,w3:4.15,x0:3,max:12*Math.PI,initial:25.2,step:.1,duration:40,samples:9000,
  xmin:-2.8140691576867094,xmax:5.522995772091708,ymin:-3.0568021943376036,ymax:2.979342218011283});
 const gs={t:GH.initial,speed:1,playing:false,last:null,cycles:0};
-const gv={venus:true,mercurio:true,paths:true,epicycles:true,segments:true,labels:true,axes:false,grid:false,progressive:false,palette:'Original',sunSize:40,selected:'geo:venus'};
+const gv={venus:true,mercurio:true,paths:false,epicycles:true,segments:true,labels:true,axes:false,grid:false,progressive:false,palette:'Original',sunSize:40,selected:'geo:venus'};
 const gc={x:0,y:0,zoom:1,original:true};
 // Terra, Sol, Vênus, Mercúrio.
 const gp={Original:['#fa7e19','#2d70b3','#c74440','#388c46'],Bauhaus:['#e5b000','#2864dd','#e53935','#18a0a5'],Oceano:['#e5963c','#449ae0','#a567cf','#0b9c8a']};
@@ -60,7 +60,7 @@ function ghTime(v,exact=false){
 }
 function ghRestart(){Object.assign(gs,{t:0,playing:false,last:null,cycles:0});ghLoop();ghRefresh();}
 function ghCenter(original=false){Object.assign(gc,{x:0,y:0,zoom:1,original});ghRefresh();}
-function ghRestore(){Object.assign(gs,{t:GH.initial,speed:1,playing:false,last:null,cycles:0});Object.assign(gv,{venus:true,mercurio:true,paths:true,epicycles:true,segments:true,labels:true,axes:false,grid:false,progressive:false,palette:'Original',sunSize:40,selected:'geo:venus'});Object.assign(gc,{x:0,y:0,zoom:1,original:true});gu.message.textContent='';ghLoop();ghRefresh();}
+function ghRestore(){Object.assign(gs,{t:GH.initial,speed:1,playing:false,last:null,cycles:0});Object.assign(gv,{venus:true,mercurio:true,paths:false,epicycles:true,segments:true,labels:true,axes:false,grid:false,progressive:false,palette:'Original',sunSize:40,selected:'geo:venus'});Object.assign(gc,{x:0,y:0,zoom:1,original:true});gu.message.textContent='';ghLoop();ghRefresh();}
 
 // 6. DESENHO
 function setup(){
