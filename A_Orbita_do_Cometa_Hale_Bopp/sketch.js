@@ -38,8 +38,8 @@ const ORIGINAL_FACTOR = Math.sqrt(1 + E_REF); // v no periélio / v_c local em R
 const DEFAULTS = {
   factor: ORIGINAL_FACTOR,
   progress: 0,
-  speed: 0.6,
-  zoom: 0.30
+  speed: 0.4,
+  zoom: 1.00
 };
 
 const COLORS = {
@@ -393,12 +393,12 @@ function createInterface() {
         </div>
         <div class="control">
           <label for="speed">Velocidade de reprodução <span class="val" id="speed-value"></span></label>
-          <input id="speed" type="range" min="0.2" max="1" step="0.2" value="0.6">
+          <input id="speed" type="range" min="0.2" max="1" step="0.2" value="${DEFAULTS.speed}">
           <div class="limits"><span>0,2×</span><span>1,0× · passo 0,2×</span></div>
         </div>
         <div class="control">
           <label for="zoom">Zoom da vista orbital <span class="val" id="zoom-value"></span></label>
-          <input id="zoom" type="range" min="0.20" max="1.00" step="0.05" value="0.30">
+          <input id="zoom" type="range" min="0.20" max="1.00" step="0.05" value="${DEFAULTS.zoom}">
           <div class="limits"><span>0,20×</span><span>1,00× · passo 0,05×</span></div>
         </div>
         <div class="buttons">
@@ -496,6 +496,7 @@ function bindCometControls() {
   });
   document.getElementById("restore").addEventListener("click", () => {
     controls = { ...DEFAULTS };
+    playing = false;
     viewCamera = { zoom: 1, dx: 0, dy: 0, dragging: false, px: 0, py: 0 };
     document.getElementById("factor").value = String(controls.factor);
     document.getElementById("progress").value = "0";
