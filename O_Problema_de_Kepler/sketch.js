@@ -289,7 +289,7 @@ function createInterface() {
     #kepler-app .below{margin-top:16px;padding:16px;display:grid;grid-template-columns:1fr 1fr;gap:18px;line-height:1.5}
     #kepler-app .chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:10px 0}
     #kepler-app .chip{background:#111c25;border-radius:7px;padding:8px;font-size:.9rem}
-    @media(max-width:980px){#kepler-app .layout{grid-template-columns:1fr}#kepler-app .controls{position:static}#kepler-app .below{grid-template-columns:1fr}}
+    @media(max-width:1124px){#kepler-app .layout{grid-template-columns:1fr}#kepler-app .controls{position:static}#kepler-app .below{grid-template-columns:1fr}}
     @media(max-width:560px){#kepler-app{padding:11px}#kepler-app .chips{grid-template-columns:1fr 1fr}#kepler-app .buttons{grid-template-columns:1fr 1fr}}
   `;
   document.head.appendChild(style);
@@ -313,7 +313,7 @@ function createInterface() {
         <div class="control"><label for="sim-time">Instante t <span class="val" id="sim-time-val"></span></label><input id="sim-time" type="range" min="0" max="40" step="0.01" value="0"><div class="limits"><span>0</span><span id="time-limit">40</span></div></div>
         <div class="control"><label for="speed">Velocidade de reprodução <span class="val" id="speed-val"></span></label><input id="speed" type="range" min="0.25" max="2" step="0.25" value="1"><div class="limits"><span>0,25×</span><span>2× · passo 0,25×</span></div></div>
         <div class="buttons"><button id="play">Reproduzir</button><button id="pause">Pausar</button><button id="restart">Reiniciar</button></div>
-        <div class="control"><label for="zoom">Zoom da vista física <span class="val" id="zoom-val"></span></label><input id="zoom" type="range" min="0.20" max="1.00" step="0.05" value="1"><div class="limits"><span>0,20×</span><span>1,00× · passo 0,05×; arraste a vista</span></div></div>
+        <div class="control"><label for="zoom">Zoom das duas vistas <span class="val" id="zoom-val"></span></label><input id="zoom" type="range" min="0.20" max="1.00" step="0.05" value="1"><div class="limits"><span>0,20×</span><span>1,00× · passo 0,05×; arraste para deslocar</span></div></div>
         <div class="buttons"><button id="restore">Restaurar</button><button id="png">Exportar PNG</button><button id="center">Centralizar</button></div>
         <div class="control"><a class="download-link" href="./sketch.js" download="sketch.js">Baixar sketch.js completo</a></div>
         <div class="status" id="status" role="status">Pronto para explorar.</div>
@@ -321,7 +321,7 @@ function createInterface() {
     </section>
     <section class="below">
       <div><h2>Modelo e resultados</h2><div class="chips" id="chips"></div><p id="current"></p><p id="invariants"></p><p id="numerics"></p></div>
-      <div><h2>Como explorar</h2><p>Compare vᵧ₀ = +0,80 e −0,80 mantendo vₓ₀ = 0,40. A rapidez inicial é igual, mas o momento angular muda de sinal. Altere q para ver como as órbitas individuais se repartem em torno do centro de massa; a órbita relativa não muda.</p><p>Com vᵧ₀ = 0, compare velocidades horizontais próximas à velocidade de escape indicada. Observe como a energia específica e a excentricidade classificam a órbita. Os quatro modos do seletor reproduzem as famílias de gráficos do notebook.</p><p><strong>Hipóteses:</strong> dois corpos puntiformes isolados, interação gravitacional newtoniana e movimento plano. O notebook usa G = 1 e massa total igual a 1; portanto as grandezas são normalizadas, sem unidades SI atribuídas.</p></div>
+      <div><h2>Como explorar</h2><p>No quadro superior, m₁ e m₂ orbitam o centro de massa (CM). No inferior, representamos a separação <strong>r = r₂ − r₁</strong> a partir do CM. A partícula de massa reduzida μ = m₁m₂/(m₁ + m₂) é uma representação equivalente do movimento relativo. Cada quadro ajusta sua escala à trajetória.</p><p>Compare vᵧ₀ = +0,80 e −0,80 mantendo vₓ₀ = 0,40. A rapidez inicial é igual, mas o momento angular muda de sinal. Altere q para ver como as órbitas individuais se repartem em torno do centro de massa; a órbita relativa não muda.</p><p>Com vᵧ₀ = 0, compare velocidades horizontais próximas à velocidade de escape indicada. Observe como a energia específica e a excentricidade classificam a órbita. Os quatro modos do seletor reproduzem as famílias de gráficos do notebook.</p><p><strong>Hipóteses:</strong> dois corpos puntiformes isolados, interação gravitacional newtoniana e movimento plano. O notebook usa G = 1 e massa total igual a 1; portanto as grandezas são normalizadas, sem unidades SI atribuídas.</p></div>
     </section>
   `);
 }
@@ -398,13 +398,15 @@ function draw() {
   updateReadouts();
 }
 
+const columnHeadingHeight = 40;
+
 function canvasHeight(w) {
   const narrow = w < 720;
   const graphHeight = narrow ? 210 : 190;
   const graphStack = 4 * graphHeight + 3 * 10;
   return narrow
-    ? 32 + 260 + 12 + graphStack + 20
-    : 32 + graphStack + 20;
+    ? 2 * columnHeadingHeight + 2 * 260 + 10 + graphStack + 20
+    : columnHeadingHeight + graphStack + 20;
 }
 
 function resizeExplorer() {
@@ -417,17 +419,12 @@ function resizeExplorer() {
 
 function windowResized() { resizeExplorer(); }
 
-function physicalPosition(state, q, body) {
-  const factor = body === 1 ? -q / (1 + q) : 1 / (1 + q);
-  return [factor * state[0], factor * state[2]];
-}
-
 // Nome próprio para evitar colisão com worldToScreen() do p5.js 2.x.
-function modelScale(area) {
+function modelScale(area, relative) {
   // Ajusta a escala ao maior afastamento físico de qualquer corpo ao CM,
   // para que as duas órbitas completas caibam no painel sem deformação.
   const q = controls.q;
-  const maxFactor = Math.max(q / (1 + q), 1 / (1 + q));
+  const maxFactor = relative ? 1 : Math.max(q / (1 + q), 1 / (1 + q));
   let maxRelativeRadius = 0;
   for (const row of samples) {
     const radius = Math.hypot(row.s[0], row.s[2]);
@@ -475,11 +472,11 @@ function mouseWheel(event) {
 function sceneArea() {
   const innerWidth = width - 32;
   if (width < 720) {
-    return { x: 16, y: 32, w: innerWidth, h: 260 };
+    return { x: 16, y: columnHeadingHeight, w: innerWidth, h: 530 };
   }
   // A órbita recebe 60% da área de desenho; os gráficos ocupam os 40% restantes.
   const sceneWidth = innerWidth * 0.60;
-  return { x: 16, y: 32, w: sceneWidth, h: 4 * 190 + 3 * 10 };
+  return { x: 16, y: columnHeadingHeight, w: sceneWidth, h: 4 * 190 + 3 * 10 };
 }
 
 // -----------------------------------------------------------------------------
@@ -488,13 +485,25 @@ function sceneArea() {
 function drawExplorerCanvas() {
   background(PAL.background);
   const scene = sceneArea();
-  drawScene(scene);
+  const half = (scene.h - 10) / 2;
+  const state = stateAt(currentTime);
+  drawScene({ ...scene, h: half }, state, false);
+  drawScene({ ...scene, y: scene.y + half + 10, h: half }, state, true);
   const narrow = width < 720;
   const panelHeight = narrow ? 210 : 190;
   const panelGap = 10;
   const panelX = narrow ? 16 : scene.x + scene.w + 12;
   const panelWidth = narrow ? width - 32 : width - panelX - 16;
-  const chartY = narrow ? scene.y + scene.h + 12 : scene.y;
+  const chartY = narrow ? scene.y + scene.h + columnHeadingHeight : scene.y;
+  push();
+  noStroke();
+  fill(PAL.white);
+  textAlign(CENTER, CENTER);
+  textSize(17);
+  textStyle(BOLD);
+  text('Órbitas', scene.x + scene.w / 2, scene.y - columnHeadingHeight / 2);
+  text('Centro de Massa', panelX + panelWidth / 2, chartY - columnHeadingHeight / 2);
+  pop();
   const data = graphModeData();
   for (let i = 0; i < 3; i++) {
     const y = chartY + i * (panelHeight + panelGap);
@@ -521,48 +530,64 @@ function drawPanelFrame(area, title) {
   noStroke(); fill(PAL.text); textAlign(LEFT, TOP); textSize(12); text(title, area.x + 9, area.y + 7);
 }
 
-function drawScene(area) {
-  drawPanelFrame(area, 'Sistema de dois corpos no referencial do centro de massa');
-  // Calcula o ajuste uma vez por quadro; a conversão repetida dos milhares de
-  // pontos da órbita usa a mesma escala sem varrer novamente toda a amostra.
-  const scale = modelScale(area);
-  const axisOrigin = modelToCanvas(0, 0, area, scale);
-  stroke(PAL.grid); strokeWeight(1);
-  line(area.x + 10, axisOrigin[1], area.x + area.w - 10, axisOrigin[1]);
-  line(axisOrigin[0], area.y + 24, axisOrigin[0], area.y + area.h - 12);
-  noStroke(); fill(PAL.muted); textSize(10); text('x', area.x + area.w - 18, axisOrigin[1] - 14); text('y', axisOrigin[0] + 7, area.y + 26);
+function drawScene(area, state, relative) {
+  const title = relative ? 'Órbita relativa da massa reduzida' : 'Dois corpos no referencial do centro de massa';
+  drawPanelFrame(area, area.w < 310 && !relative ? 'Dois corpos no referencial do CM' : title);
+  const scale = modelScale(area, relative);
+  const [cx, cy] = modelToCanvas(0, 0, area, scale);
   const q = controls.q;
-  // Trajetórias completas, discretas, para contextualizar o percurso já traçado.
-  for (let body = 1; body <= 2; body++) {
-    const color = body === 1 ? PAL.blue : PAL.copper;
-    noFill(); stroke(color); strokeWeight(1); drawingContext.globalAlpha = 0.22;
-    beginShape();
-    for (const row of samples) { const p = physicalPosition(row.s, q, body); const sp = modelToCanvas(p[0], p[1], area, scale); vertex(sp[0], sp[1]); }
-    endShape(); drawingContext.globalAlpha = 1;
-    noFill(); stroke(color); strokeWeight(2.2); beginShape();
-    for (const row of samples) {
-      if (row.t > currentTime) break;
-      const p = physicalPosition(row.s, q, body); const sp = modelToCanvas(p[0], p[1], area, scale); vertex(sp[0], sp[1]);
+  const bodies = relative
+    ? [{ k: 1, label: 'μ', ink: PAL.green }]
+    : [{ k: -q / (1 + q), label: 'm₁', ink: PAL.blue },
+       { k: 1 / (1 + q), label: 'm₂', ink: PAL.copper }];
+  const ctx = drawingContext;
+  push();
+  ctx.beginPath();
+  ctx.rect(area.x + 2, area.y + 24, area.w - 4, area.h - 48);
+  ctx.clip();
+  stroke(PAL.grid); strokeWeight(1);
+  line(area.x + 10, cy, area.x + area.w - 10, cy);
+  line(cx, area.y + 24, cx, area.y + area.h - 24);
+  noStroke(); fill(PAL.muted); textSize(10);
+  text('x', area.x + area.w - 18, cy - 14);
+  text('y', cx + 7, area.y + 26);
+  for (const body of bodies) {
+    const f = scale * body.k;
+    body.x = cx + f * state[0];
+    body.y = cy - f * state[2];
+    ctx.save();
+    ctx.strokeStyle = body.ink;
+    ctx.lineJoin = 'round';
+    for (const past of [false, true]) {
+      ctx.globalAlpha = past ? 1 : 0.38;
+      ctx.lineWidth = past ? 2.2 : 1.2;
+      ctx.beginPath();
+      for (const row of samples) {
+        if (past && row.t > currentTime) break;
+        ctx.lineTo(cx + f * row.s[0], cy - f * row.s[2]);
+      }
+      if (past) ctx.lineTo(body.x, body.y);
+      ctx.stroke();
     }
-    endShape();
+    ctx.restore();
   }
-  // Centro de massa e corpos no instante atual.
-  const cm = modelToCanvas(0, 0, area, scale);
-  stroke(PAL.gold); strokeWeight(1.3); line(cm[0] - 5, cm[1], cm[0] + 5, cm[1]); line(cm[0], cm[1] - 5, cm[0], cm[1] + 5);
-  fill(PAL.muted); noStroke(); textSize(10); text('CM', cm[0] + 7, cm[1] + 6);
-  const state = stateAt(currentTime);
-  for (let body = 1; body <= 2; body++) {
-    const p = physicalPosition(state, q, body);
-    const sp = modelToCanvas(p[0], p[1], area, scale);
-    const color = body === 1 ? PAL.blue : PAL.copper;
-    fill(color); stroke(PAL.white); strokeWeight(1.3); circle(sp[0], sp[1], 13);
-    noStroke(); fill(PAL.text); textSize(11); text(`m${body}`, sp[0] + 8, sp[1] - 12);
+  const start = relative ? {x:cx, y:cy} : bodies[0];
+  const end = bodies[bodies.length - 1];
+  stroke(PAL.muted); strokeWeight(1); line(start.x, start.y, end.x, end.y);
+  stroke(PAL.gold); strokeWeight(1.3);
+  line(cx - 5, cy, cx + 5, cy); line(cx, cy - 5, cx, cy + 5);
+  noStroke(); fill(PAL.gold); textSize(10);
+  text('CM', cx + 7, cy + 6);
+  for (const body of bodies) {
+    fill(body.ink); stroke(PAL.white); strokeWeight(1.3);
+    circle(body.x, body.y, 13);
+    noStroke(); fill(PAL.text); textSize(12);
+    text(body.label, body.x + (body.x < cx ? -23 : 9), body.y - 13);
   }
-  const p1 = physicalPosition(state, q, 1), p2 = physicalPosition(state, q, 2);
-  const screen1 = modelToCanvas(p1[0], p1[1], area, scale), screen2 = modelToCanvas(p2[0], p2[1], area, scale);
-  stroke(PAL.muted); strokeWeight(1); line(screen1[0], screen1[1], screen2[0], screen2[1]);
-  noStroke(); fill(PAL.muted); textAlign(LEFT, BOTTOM); textSize(10);
-  text(`t = ${fmt(currentTime, 2)} · r = ${fmt(Math.hypot(state[0], state[2]), 4)} · q = ${fmt(q, 2)} · arraste para deslocar; roda para zoom`, area.x + 10, area.y + area.h - 8);
+  pop();
+  const info = relative ? 'μ = ' + fmt(q / (1 + q) ** 2, 4) : 'q = ' + fmt(q, 2);
+  noStroke(); fill(PAL.muted); textAlign(LEFT, BOTTOM); textSize(11);
+  text(`t = ${fmt(currentTime, 2)}   ·   r = ${fmt(Math.hypot(state[0], state[2]), 4)}   ·   ${info}`, area.x + 10, area.y + area.h - 7);
 }
 
 function graphModeData() {
