@@ -149,10 +149,18 @@ function exRange(id,nome,min,max,passo){
 }
 function exCheck(id,nome){return '<label><input id="ex-'+id+'" type="checkbox"> '+nome+'</label>';}
 function exDimensoes(){
-  const w=Math.max(220,Math.floor(ex.ui.tela.clientWidth));
-  return [w,Math.min(555,Math.max(320,Math.round(w*.69)))];
+  const tela=ex.ui.tela;
+  return [Math.max(1,tela.clientWidth),Math.max(1,tela.clientHeight)];
 }
-function windowResized(){if(ex.ui.tela)resizeCanvas(...exDimensoes());}
+function exAjustarQuadro(){
+  // O quadro completo inclui a borda, o título e a legenda.
+  const alvo=ex.ui.controles.getBoundingClientRect().height*.9;
+  ex.ui.quadro.style.height=alvo+'px';
+}
+function exAjustarCanvas(){
+  const [w,h]=exDimensoes();
+  if(w!==width || h!==height)resizeCanvas(w,h);
+}
 
 function setup(){
   document.title='Elipse — Excentricidade';
@@ -163,21 +171,21 @@ function setup(){
     body{margin:0;background:#0b1017;color:#f2f3ef;font:16px/1.55 system-ui,sans-serif}
     #ex-app{--linha:#354657;--suave:#bac6d0;--azul:#a3d5ff;max-width:1350px;margin:auto;padding:32px clamp(13px,4vw,54px) 44px}
     #ex-app *{box-sizing:border-box}
-    #ex-app header{margin:0 0 22px;padding:0 0 21px;border-bottom:1px solid var(--linha)}
+    #ex-app header{text-align:center;margin:0 0 22px;padding:0 0 21px;border-bottom:1px solid var(--linha)}
     #ex-app h1{font:500 clamp(2.65rem,6vw,5.2rem)/1.05 Georgia,serif;letter-spacing:-.045em;margin:0 0 11px}
     #ex-app h2{font-size:1.22rem;margin:0 0 12px}
     #ex-app p{color:var(--suave);margin:.6em 0}
     #ex-app header p{margin:0}
     .stl-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,322px);gap:16px;align-items:start}
     .stl-card{min-width:0;background:#131e2a;border:1px solid var(--linha);border-radius:13px;padding:15px}
-    .stl-plot{padding:0;overflow:hidden}
+    .stl-plot{padding:0;overflow:hidden;display:grid;grid-template-rows:auto minmax(0,1fr) auto}
     .stl-head,.stl-legend{display:flex;align-items:center;flex-wrap:wrap;gap:7px 13px;padding:10px 14px}
     .stl-head{justify-content:space-between}
     .stl-head h2{margin:0!important}
     .stl-head output{color:var(--azul);font-size:.87rem}
     .stl-legend{font-size:.86rem;color:var(--suave)}
     .stl-legend span::before{content:'';display:inline-block;width:.58em;height:.58em;border-radius:50%;margin-right:.45em;background:var(--cor)}
-    #ex-tela{line-height:0;background:#000;overflow:hidden}
+    #ex-tela{min-width:0;min-height:0;line-height:0;background:#000;overflow:hidden}
     #ex-tela canvas{display:block;cursor:grab;touch-action:none}
     #ex-tela canvas:active{cursor:grabbing}
     .stl-controls{display:grid;gap:10px}
@@ -205,7 +213,7 @@ function setup(){
     .stl-param{display:grid;grid-template-columns:1fr 1fr;gap:9px}
     .stl-read{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 10px;margin:0;font-size:.9rem}
     .stl-read dd{margin:0;color:var(--azul);text-align:right;font-variant-numeric:tabular-nums}
-    .stl-text{max-width:90ch}
+    .stl-text{width:80%;margin-inline:auto;overflow-wrap:anywhere}
     .stl-text li{margin-bottom:.45em}
     .stl-formula{overflow-wrap:anywhere;padding:.6em .8em;border-left:3px solid var(--azul);background:#101923}
     .stl-note{font-size:.88rem}
@@ -282,8 +290,13 @@ function setup(){
   </section>`;
   document.body.append(app);
   for(const n of app.querySelectorAll('[id^="ex-"]'))ex.ui[n.id.slice(3)]=n;
+  ex.ui.controles=app.querySelector('.stl-controls');
+  ex.ui.quadro=app.querySelector('.stl-plot');
+  exAjustarQuadro();
   const cv=createCanvas(...exDimensoes());
   cv.parent(ex.ui.tela);
+  new ResizeObserver(exAjustarQuadro).observe(ex.ui.controles,{box:'border-box'});
+  new ResizeObserver(exAjustarCanvas).observe(ex.ui.tela);
   describe('Família de elipses em torno de um foco polar comum. As dimensões e a posição do ponto selecionado aparecem nas leituras.');
   exVincular(cv,fonte?.src??'sketch.js');
   exAtualizar();

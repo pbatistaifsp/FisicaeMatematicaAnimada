@@ -5,7 +5,7 @@
  */
 
 // 1. CONSTANTES E ESTADOS
-const EL_INITIAL={a:4.5,b:3.6,t:.668,speed:.5};
+const EL_INITIAL={a:7.7,b:4.9,t:.668,speed:.5};
 const EL_MAX_A=10,EL_MAX_B=10; // Máximos provisórios, ainda não confirmados.
 const EL_TMAX=2*Math.PI;
 const EL_VIEW={xmin:-17.29523081114011,xmax:17.700517858111798,ymin:-11.814433427347108,ymax:12.306455011510959};
